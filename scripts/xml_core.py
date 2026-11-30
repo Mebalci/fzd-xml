@@ -6,7 +6,7 @@ import json
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
-from dataclasses import dataclass
+from collections import defaultdict
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -25,7 +25,7 @@ IDENTIFIER_TAGS = {
     ),
     "producer_code": ("PRODUCERCODE", "URETICIKODU", "MODEL_KODU"),
 }
-MATCH_PRIORITY = ("barcode", "code", "source_id", "producer_code")
+STRONG_IDENTIFIERS = ("barcode", "code", "source_id")
 
 
 def local_name(tag: str) -> str:
@@ -46,10 +46,11 @@ def node_texts(product: ET.Element) -> dict[str, set[str]]:
 
 
 def first_text(product: ET.Element, names: Iterable[str]) -> str:
-    wanted = {name.upper() for name in names}
-    for node in product.iter():
-        if local_name(node.tag) in wanted and node.text:
-            return node.text.strip()
+    nodes = list(product) + [node for child in product for branch in child for node in branch.iter()]
+    for name in names:
+        for node in nodes:
+            if local_name(node.tag) == name.upper() and (node.text or "").strip():
+                return node.text.strip()
     return ""
 
 
@@ -68,18 +69,31 @@ def product_summary(product: ET.Element) -> dict[str, str]:
     }
 
 
-def matches(product: ET.Element, rule: dict[str, Any]) -> bool:
-    values = node_texts(product)
-    for field in MATCH_PRIORITY:
-        expected = normalized(rule.get(field))
-        if not expected:
-            continue
-        tags = IDENTIFIER_TAGS[field]
-        for tag in tags:
-            if expected in values.get(tag.upper(), set()):
-                return True
-        return False
-    return False
+def identifier_index(products):
+    index = {field: defaultdict(set) for field in IDENTIFIER_TAGS}
+    for position, product in enumerate(products):
+        values = node_texts(product)
+        for field, tags in IDENTIFIER_TAGS.items():
+            for tag in tags:
+                for value in values.get(tag, ()):
+                    index[field][value].add(position)
+    return index
+
+
+def resolve_product(index, rule):
+    fields = [field for field in STRONG_IDENTIFIERS if normalized(rule.get(field))]
+    if not fields:
+        fields = ["producer_code"]
+    hits = [index[field].get(normalized(rule.get(field))) for field in fields]
+    hits = [candidates for candidates in hits if candidates]
+    if not hits:
+        return None, "not_found"
+    candidates = set.intersection(*hits)
+    if not candidates:
+        return None, "conflicting_identifiers"
+    if len(candidates) != 1:
+        return None, "ambiguous_match"
+    return next(iter(candidates)), ""
 
 
 def set_direct_child(product: ET.Element, tag_name: str, value: str) -> None:
@@ -118,15 +132,18 @@ def build_filtered_tree(
     selected: list[ET.Element] = []
     selected_summaries: list[dict[str, str]] = []
     missing: list[dict[str, Any]] = []
-    used_product_ids: set[int] = set()
+    index = identifier_index(products)
+    resolutions = [resolve_product(index, rule) for rule in enabled_rules]
+    claims = defaultdict(int)
+    for position, _ in resolutions:
+        if position is not None:
+            claims[position] += 1
 
-    for rule in enabled_rules:
-        hit = next((p for p in products if id(p) not in used_product_ids and matches(p, rule)), None)
-        if hit is None:
-            missing.append(rule)
+    for rule, (position, reason) in zip(enabled_rules, resolutions):
+        if position is None or claims[position] > 1:
+            missing.append({**rule, "reason": reason or "duplicate_match"})
             continue
-        used_product_ids.add(id(hit))
-        cloned = copy.deepcopy(hit)
+        cloned = copy.deepcopy(products[position])
         enrich_images(
             cloned,
             rule,

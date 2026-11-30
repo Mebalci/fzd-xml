@@ -31,7 +31,7 @@ VS Code içinden `Terminal > Run Task` menüsünde şu görevler bulunur:
 3. Gerekirse her satıra bir ek görsel URL'si gir.
 4. `Değişiklikleri kaydet` düğmesine bas.
 5. `XML'i şimdi oluştur` ile gerçek kaynakta test et.
-6. Sonuç doğruysa `publish.ps1` dosyasını çalıştır veya VS Code görevinden GitHub'a gönder.
+6. Sonuç doğruysa `publish.bat` dosyasını çalıştır veya VS Code görevinden GitHub'a gönder.
 
 ### Excel ile toplu ürün düzenleme
 
@@ -42,7 +42,7 @@ VS Code içinden `Terminal > Run Task` menüsünde şu görevler bulunur:
 5. Panelde içe aktarma yöntemini seç: mevcut listeyi değiştir veya mevcut listeye ekle.
 6. `Excel'den içe aktar` ile dosyayı seç. Hatalı ya da yinelenen eşleştirme alanı varsa liste değiştirilmez.
 7. Önizlemeyi kontrol et ve `Değişiklikleri kaydet` düğmesine bas.
-8. `XML'i şimdi oluştur` ile doğrula, ardından `publish.ps1` ile GitHub'a gönder.
+8. `XML'i şimdi oluştur` ile doğrula, ardından `publish.bat` ile GitHub'a gönder.
 
 ## GitHub kurulumu
 
@@ -83,10 +83,10 @@ Bu adresi Qukasoft'ta yeni ve ayrı bir XML kaynağı olarak kullan.
 
 ## Hata güvenliği
 
-- Seçili ürünlerden biri kaynakta bulunamazsa işlem hata verir ve eksik XML yayımlanmaz.
-- Hiç ürün eşleşmezse boş XML oluşturulmaz.
-- Qukasoft bu nedenle geçici kaynak hatasında ürünleri yanlışlıkla silinmiş görmez.
-- `docs/status.json` son başarılı üretimin özetini içerir.
+- Kaynakta eşleşen aktif ürünler yayımlanır. Eşleşmeyenler yerel panelde ve GitHub Pages durum sayfasında nedenleriyle listelenir. Kayıtlar ürün listenizde kalır ve sonraki üretimde tekrar kontrol edilir.
+- Barkod, ürün kodu veya kaynak ID'den biri kaynakta artık yoksa diğer kimlikler eşleştirmeyi kurtarabilir. Kimlikler farklı ürünleri gösterirse veya birden fazla aday kalırsa satır raporlanır. Yalnızca üretici kodu bulunan satırlar tek bir kaynak ürünüyle eşleşmelidir.
+- Hiç ürün eşleşmezse veya kaynak okunamazsa mevcut yayın korunur. Sıfır eşleşme raporu yerel panelde ve Actions üretim günlüğünde görülür.
+- Excel'e elle veri girerken kimlik sütunlarını metin olarak tut. Özellikle baştaki ve sondaki sıfırları koru.
 
 ## Önemli
 

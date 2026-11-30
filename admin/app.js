@@ -98,10 +98,28 @@ async function load() {
   const state = await request('/api/state');
   products = state.products.map(blankProduct);
   renderProducts();
-  if (state.status) {
-    $('#lastBuild').textContent = new Date(state.status.generated_at_utc).toLocaleString('tr-TR');
-    $('#buildStatus').textContent = `${state.status.selected_product_count} ürün hazır`;
-  }
+  renderBuildStatus(state.status);
+}
+
+function renderBuildStatus(status) {
+  if (!status) return;
+  const reasons = {
+    not_found: 'Kaynakta bulunamadı',
+    conflicting_identifiers: 'Kimlikler farklı ürünlere işaret ediyor',
+    ambiguous_match: 'Birden fazla kaynak ürünü eşleşiyor',
+    duplicate_match: 'Birden fazla liste satırı aynı ürünü seçiyor',
+  };
+  const missing = status.missing_products || [];
+  $('#lastBuild').textContent = new Date(status.generated_at_utc).toLocaleString('tr-TR');
+  $('#buildStatus').textContent = status.ok ? `${status.selected_product_count} ürün hazır` : 'XML korundu';
+  $('#missingPanel').hidden = missing.length === 0;
+  $('#missingSummary').textContent = `${missing.length} ürün eşleşmedi. Bu kayıtlar ürün listenizde duruyor.`;
+  $('#missingProducts').replaceChildren(...missing.map(product => {
+    const item = document.createElement('li');
+    item.textContent = [product.name, product.code, product.barcode, product.source_id, product.producer_code,
+      reasons[product.reason] || reasons.not_found].filter(Boolean).join(' · ');
+    return item;
+  }));
 }
 
 async function save() {
@@ -165,8 +183,10 @@ $('#build').addEventListener('click', async () => {
     await save();
     $('#output').textContent = 'Kaynak XML indiriliyor ve filtreleniyor...';
     const result = await request('/api/build', {method: 'POST'});
-    $('#output').textContent = result.stdout || result.stderr;
-    await load();
+    renderBuildStatus(result.status);
+    $('#output').textContent = result.ok
+      ? `XML oluşturuldu. ${result.status.selected_product_count} ürün hazır, ${result.status.missing_product_count} ürün eşleşmedi.`
+      : result.stderr;
   } catch (e) { $('#output').textContent = `HATA: ${e.message}`; }
 });
 

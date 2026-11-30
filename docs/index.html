@@ -2,5 +2,32 @@
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FZD XML Durumu</title><style>
 body{font-family:Arial,sans-serif;max-width:760px;margin:60px auto;padding:0 20px;color:#172033}a{color:#1268d3}.card{border:1px solid #dce2ec;border-radius:12px;padding:24px}pre{background:#f4f6fa;padding:14px;border-radius:8px;overflow:auto}
-</style></head><body><div class="card"><h1>FZD Filtrelenmiş Ürün XML'i</h1><p><a href="urunler.xml">urunler.xml dosyasını aç</a></p><pre id="status">Durum yükleniyor...</pre></div>
-<script>fetch('status.json').then(r=>r.json()).then(s=>document.querySelector('#status').textContent=JSON.stringify(s,null,2)).catch(()=>document.querySelector('#status').textContent='Henüz XML üretilmedi.');</script></body></html>
+</style></head><body><div class="card"><h1>FZD Filtrelenmiş Ürün XML'i</h1>
+<p><a href="urunler.xml">urunler.xml dosyasını aç</a> · <a href="status.json">Durum raporunu aç</a></p>
+<p id="status">Durum yükleniyor...</p>
+<h2>Eşleşmeyen ürünler</h2><ul id="missing"></ul>
+</div>
+<script>
+const statusMessage = document.querySelector('#status');
+const missingList = document.querySelector('#missing');
+fetch('status.json', {cache: 'no-cache'}).then(response => {
+  if (!response.ok) throw new Error(response.status);
+  return response.json();
+}).then(status => {
+  const reasons = {
+    not_found: 'Kaynakta bulunamadı',
+    conflicting_identifiers: 'Kimlikler farklı ürünlere işaret ediyor',
+    ambiguous_match: 'Birden fazla kaynak ürünü eşleşiyor',
+    duplicate_match: 'Birden fazla liste satırı aynı ürünü seçiyor'
+  };
+  const date = new Date(status.generated_at_utc).toLocaleString('tr-TR', {timeZone: 'Europe/Istanbul'});
+  statusMessage.textContent = `Son yayın: ${date} · ${status.selected_product_count} ürün yayımlandı · ${status.missing_product_count} ürün eşleşmedi`;
+  for (const product of status.missing_products || []) {
+    const item = document.createElement('li');
+    item.textContent = [product.name, product.code, product.barcode, product.source_id, product.producer_code,
+      reasons[product.reason] || reasons.not_found].filter(Boolean).join(' · ');
+    missingList.appendChild(item);
+  }
+  if (!missingList.children.length) missingList.textContent = 'Tüm aktif ürünler eşleşti.';
+}).catch(() => { statusMessage.textContent = 'Yayın raporu yüklenemedi.'; });
+</script></body></html>

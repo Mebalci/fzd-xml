@@ -115,19 +115,28 @@ class Handler(SimpleHTTPRequestHandler):
                 self.send_json({"ok": False, "error": str(exc)}, 400)
             return
         if self.path == "/api/build":
-            completed = subprocess.run(
-                [sys.executable, str(ROOT / "scripts/build_filtered_xml.py")],
-                cwd=ROOT,
-                capture_output=True,
-                text=True,
-                timeout=240,
-            )
+            settings = load_json(SETTINGS_FILE)
+            retries = int(settings.get("request_retries", 3))
+            timeout = int(settings.get("request_timeout_seconds", 120))
+            try:
+                completed = subprocess.run(
+                    [sys.executable, "-X", "utf8", str(ROOT / "scripts/build_filtered_xml.py")],
+                    cwd=ROOT,
+                    capture_output=True,
+                    encoding="utf-8",
+                    timeout=timeout * retries + 3 * sum(range(1, retries)) + 30,
+                )
+            except subprocess.TimeoutExpired:
+                self.send_json({"error": "XML üretimi zaman aşımına uğradı."}, 504)
+                return
+            if not completed.stdout:
+                self.send_json({"error": completed.stderr.strip() or "XML üretilemedi."}, 502)
+                return
             self.send_json({
                 "ok": completed.returncode == 0,
-                "returncode": completed.returncode,
-                "stdout": completed.stdout,
+                "status": json.loads(completed.stdout),
                 "stderr": completed.stderr,
-            }, 200 if completed.returncode == 0 else 500)
+            })
             return
         self.send_json({"ok": False, "error": "Bilinmeyen işlem"}, 404)
 

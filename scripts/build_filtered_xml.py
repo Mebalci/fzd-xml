@@ -23,14 +23,16 @@ def main() -> int:
     parser.add_argument("--source-file", help="İnternet yerine yerel XML dosyası kullanır.")
     parser.add_argument("--source-url", help="settings.json içindeki kaynak adresini geçersiz kılar.")
     parser.add_argument("--output", help="Çıktı XML yolunu geçersiz kılar.")
+    parser.add_argument("--products-file", type=Path, default=PROJECT_ROOT / "config/products.json")
+    parser.add_argument("--status-output", help="Durum raporu yolunu geçersiz kılar.")
     parser.add_argument("--allow-missing", action="store_true", help="Eksik ürün olsa da çıktı üretir.")
     args = parser.parse_args()
 
     settings = load_json(PROJECT_ROOT / "config/settings.json")
-    rules = load_json(PROJECT_ROOT / "config/products.json")
+    rules = load_json(args.products_file)
     source_url = args.source_url or settings["source_url"]
     output_path = resolve_project_path(args.output or settings["output_file"])
-    status_path = resolve_project_path(settings["status_file"])
+    status_path = resolve_project_path(args.status_output or settings["status_file"])
 
     if args.source_file:
         source_bytes = Path(args.source_file).read_bytes()
@@ -45,35 +47,38 @@ def main() -> int:
 
     tree, selected, missing = build_filtered_tree(source_bytes, rules, settings)
     fail_on_missing = bool(settings.get("fail_on_missing_products", True)) and not args.allow_missing
-    if missing and fail_on_missing:
-        missing_text = ", ".join(item.get("code") or item.get("barcode") or item.get("name", "?") for item in missing)
-        raise RuntimeError(
-            "Bazı ürünler kaynak XML'de bulunamadı. Eski XML korunuyor. Eksik: " + missing_text
-        )
+    error = ""
+    output_hash = None
     if not selected:
-        raise RuntimeError("Hiç ürün eşleşmedi. Boş XML yayımlanmadı.")
-
-    buffer = io.BytesIO()
-    tree.write(buffer, encoding="utf-8", xml_declaration=True, short_empty_elements=True)
-    output_bytes = buffer.getvalue()
-    atomic_write(output_path, output_bytes)
+        error = "Hiç ürün eşleşmedi. Mevcut XML korundu."
+    elif missing and fail_on_missing:
+        error = "Bazı ürünler eşleşmedi. Mevcut XML korundu."
+    else:
+        buffer = io.BytesIO()
+        tree.write(buffer, encoding="utf-8", xml_declaration=True, short_empty_elements=True)
+        output_bytes = buffer.getvalue()
+        atomic_write(output_path, output_bytes)
+        output_hash = sha256(output_bytes)
 
     status = {
-        "ok": True,
+        "ok": not error,
+        "error": error,
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "source": source_label,
         "source_sha256": sha256(source_bytes),
-        "output_sha256": sha256(output_bytes),
+        "output_sha256": output_hash,
         "selected_product_count": len(selected),
         "missing_product_count": len(missing),
         "selected_products": selected,
         "missing_products": [
-            {key: item.get(key, "") for key in ("name", "source_id", "code", "barcode", "producer_code")}
+            {key: item.get(key, "") for key in ("name", "source_id", "code", "barcode", "producer_code", "reason")}
             for item in missing
         ],
     }
     save_json(status_path, status)
     print(json.dumps(status, ensure_ascii=False, indent=2))
+    if error:
+        raise RuntimeError(error)
     return 0
 
 
