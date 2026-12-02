@@ -14672,5 +14672,5459 @@
     "barcode": "8698806212639",
     "producer_code": "Tw2016las55100",
     "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Seramik Başlangıç Seti",
+    "source_id": "459763",
+    "code": "4162.00023",
+    "barcode": "8682279222882",
+    "producer_code": "4162.00023",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Seramik Hamuru 1000 GR Beyaz VK1000BYZ",
+    "source_id": "270160",
+    "code": "4162.00018",
+    "barcode": "8681057474789",
+    "producer_code": "Vk1000byz",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Seramik Hamuru 250 GR Beyaz VK250BYZ",
+    "source_id": "259994",
+    "code": "4162.00016",
+    "barcode": "8681057474734",
+    "producer_code": "Vk250byz",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Seramik Hamuru 500 GR Beyaz VK500BYZ",
+    "source_id": "259992",
+    "code": "4162.00014",
+    "barcode": "8681057474727",
+    "producer_code": "Vk500byz",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Seramik Hamuru Terracotta 1000 GR Kahverengi VK1000KHV",
+    "source_id": "259991",
+    "code": "4162.00013",
+    "barcode": "8681057474796",
+    "producer_code": "Vk1000khv",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Seramik Hamuru Terracotta 250 GR Kahverengi VK250KHV",
+    "source_id": "259993",
+    "code": "4162.00015",
+    "barcode": "8681057474741",
+    "producer_code": "Vk250khv",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Seramik Hamuru Terracotta 500 GR Kahverengi VK500KHV",
+    "source_id": "259995",
+    "code": "4162.00017",
+    "barcode": "8681057474710",
+    "producer_code": "Vk500khv",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Seramik Kalemlik Seti",
+    "source_id": "532323",
+    "code": "4162.00066",
+    "barcode": "8683649198059",
+    "producer_code": "Skl_penbx",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Seramik Mandala Seti",
+    "source_id": "532320",
+    "code": "4162.00064",
+    "barcode": "8683649198066",
+    "producer_code": "Mndlaset",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Sevimli Dostlar Seramik Boyama Seti",
+    "source_id": "577705",
+    "code": "4162.00090",
+    "barcode": "8683649198158",
+    "producer_code": "Svm_dost0116",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Sevimli Hayvanlar Seti",
+    "source_id": "532319",
+    "code": "4162.00063",
+    "barcode": "8683649198035",
+    "producer_code": "35Anm_tr",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Tekli Merdane Seti",
+    "source_id": "501783",
+    "code": "4162.00060",
+    "barcode": "8683659198018",
+    "producer_code": "8683659198018",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Otantik Sanat Seti- Lale",
+    "source_id": "577703",
+    "code": "4162.00088",
+    "barcode": "8683649198134",
+    "producer_code": "Otntk_0134",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Sanat Kiti SNT3SET",
+    "source_id": "295461",
+    "code": "4162.00020",
+    "barcode": "8681057474758",
+    "producer_code": "4162.00020",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Testi Seti",
+    "source_id": "424000",
+    "code": "4162.00034",
+    "barcode": "8682279222875",
+    "producer_code": "4162.00034",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Vazo Saksı Seti SKLVSSET",
+    "source_id": "363407",
+    "code": "4162.00021",
+    "barcode": "8682279222820",
+    "producer_code": "Şkl 3 Lü",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Evrak Çantası Deri Koyu Kahve 212-16",
+    "source_id": "549394",
+    "code": "3440.00939",
+    "barcode": "2702000212169",
+    "producer_code": "212-16",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "System 3 Original 150 Ml Fluoro Red",
+    "source_id": "545723",
+    "code": "1282.17891",
+    "barcode": "15011386076567",
+    "producer_code": "129150544",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "System 3 Original 150 Ml Fluoro Yellow",
+    "source_id": "545736",
+    "code": "1282.17904",
+    "barcode": "15011386076543",
+    "producer_code": "129150681",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Magnet Seti",
+    "source_id": "393572",
+    "code": "4162.00026",
+    "barcode": "8682279222837",
+    "producer_code": "4162.00026",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Mandala 15 Li",
+    "source_id": "532318",
+    "code": "4162.00062",
+    "barcode": "8683649198073",
+    "producer_code": "15Mndl",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Mantar Kumbara",
+    "source_id": "393574",
+    "code": "4162.00028",
+    "barcode": "8682279222844",
+    "producer_code": "4162.00028",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Merdane Seti 2 Li",
+    "source_id": "463535",
+    "code": "4162.00037",
+    "barcode": "8681057474802",
+    "producer_code": "8681057474802",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Merdane Seti 3 Lü",
+    "source_id": "532322",
+    "code": "4162.00065",
+    "barcode": "8683649198028",
+    "producer_code": "Mrdn3",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Şekil Model Hamur Seti HOB1SET",
+    "source_id": "275188",
+    "code": "4162.00019",
+    "barcode": "8681057474772",
+    "producer_code": "4162.00019",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Classic Deri Modio Mat Siyah 410-38",
+    "source_id": "549348",
+    "code": "3440.00912",
+    "barcode": "2702000410381",
+    "producer_code": "410-38",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Classic Deri Siyah 410-11",
+    "source_id": "549347",
+    "code": "3440.00911",
+    "barcode": "2702000410114",
+    "producer_code": "410-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Classic Deri White Çester Kahve 480-41",
+    "source_id": "549357",
+    "code": "3440.00917",
+    "barcode": "2702000480414",
+    "producer_code": "480-41",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Classic Deri White Mat Siyah 480-11",
+    "source_id": "549355",
+    "code": "3440.00916",
+    "barcode": "2702000480117",
+    "producer_code": "480-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Classic Lüks Suni Deri Krako Siyah 4410-118",
+    "source_id": "549226",
+    "code": "3440.00844",
+    "barcode": "2702044101184",
+    "producer_code": "4410-118",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Classic Lüks Suni Deri Marıne Kahve 4410-146",
+    "source_id": "549228",
+    "code": "3440.00846",
+    "barcode": "2702044101467",
+    "producer_code": "4410-146",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Classic Lüks Suni Deri Mat Siyah 4410-111",
+    "source_id": "549221",
+    "code": "3440.00842",
+    "barcode": "2702044101115",
+    "producer_code": "4410-111",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Classic Lüks Suni Deri Maya 4410-140",
+    "source_id": "549227",
+    "code": "3440.00845",
+    "barcode": "2702044101405",
+    "producer_code": "4410-140",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Classic Lüks Suni Deri Parlak Siyah 4410-112",
+    "source_id": "549224",
+    "code": "3440.00843",
+    "barcode": "2702044101122",
+    "producer_code": "4410-112",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Classic 410",
+    "source_id": "519360",
+    "code": "3440.00620",
+    "barcode": "8692702004107",
+    "producer_code": "410-",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Dıplomate 610",
+    "source_id": "519371",
+    "code": "3440.00647",
+    "barcode": "8692702006101",
+    "producer_code": "610",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri New Dıplomate 634",
+    "source_id": "519154",
+    "code": "3440.00652",
+    "barcode": "8692702006347",
+    "producer_code": "634",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri New Dıplomate 650",
+    "source_id": "519155",
+    "code": "3440.00653",
+    "barcode": "8692702006507",
+    "producer_code": "650",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri New Dıplomate 630",
+    "source_id": "519373",
+    "code": "3440.00651",
+    "barcode": "8692702006309",
+    "producer_code": "630",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Old Classic 442",
+    "source_id": "519139",
+    "code": "3440.00625",
+    "barcode": "8692702004428",
+    "producer_code": "442",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Smoothy 512",
+    "source_id": "519365",
+    "code": "3440.00635",
+    "barcode": "8692702005128",
+    "producer_code": "512-",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Smoothy 514",
+    "source_id": "519367",
+    "code": "3440.00637",
+    "barcode": "8692702005142",
+    "producer_code": "514-",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Ve Ağaç Antik Kahve 700-39",
+    "source_id": "549381",
+    "code": "3440.00931",
+    "barcode": "2702000700390",
+    "producer_code": "700-39",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Ve Ağaç Mat Siyah 670-11",
+    "source_id": "549380",
+    "code": "3440.00930",
+    "barcode": "2702000670112",
+    "producer_code": "670-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Ve Ağaç Mat Siyah 710-11",
+    "source_id": "549385",
+    "code": "3440.00932",
+    "barcode": "2702000710115",
+    "producer_code": "710-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Ve Ağaç Mat Siyah 760-11",
+    "source_id": "549386",
+    "code": "3440.00933",
+    "barcode": "2702000760110",
+    "producer_code": "760-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Ve Ağaç Mat Siyah 770-11",
+    "source_id": "549387",
+    "code": "3440.00934",
+    "barcode": "2702000770119",
+    "producer_code": "770-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Ve Ağaç Mat Siyah 780-11",
+    "source_id": "549388",
+    "code": "3440.00935",
+    "barcode": "2702000780118",
+    "producer_code": "780-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri Ve Ağaç Mat Siyah 795 11",
+    "source_id": "549390",
+    "code": "3440.00936",
+    "barcode": "2702000795112",
+    "producer_code": "795 11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri White Classic 480",
+    "source_id": "519364",
+    "code": "3440.00632",
+    "barcode": "8692702004800",
+    "producer_code": "480",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Deri White Gold 580",
+    "source_id": "269858",
+    "code": "3440.00131",
+    "barcode": "8692702005807",
+    "producer_code": "580-",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Dıplomate Deri Mat Siyah 610-11",
+    "source_id": "549363",
+    "code": "3440.00923",
+    "barcode": "2702000610118",
+    "producer_code": "610-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Dıplomate Deri Maya 610-40",
+    "source_id": "549369",
+    "code": "3440.00924",
+    "barcode": "2702000610408",
+    "producer_code": "610-40",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Dıplomate Deri Rançara 412-46",
+    "source_id": "549349",
+    "code": "3440.00913",
+    "barcode": "2702000412460",
+    "producer_code": "412-46",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Dıplomate Lüks Suni Deri Krako Siyah 4620-118",
+    "source_id": "549262",
+    "code": "3440.00861",
+    "barcode": "2702046201189",
+    "producer_code": "4620-118",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Dıplomate Lüks Suni Deri Marıne Siyah 4620-116",
+    "source_id": "549260",
+    "code": "3440.00860",
+    "barcode": "2702046201165",
+    "producer_code": "4620-116",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Dıplomate Lüks Suni Deri Parlak Siyah 4620-112",
+    "source_id": "549258",
+    "code": "3440.00859",
+    "barcode": "2702046201127",
+    "producer_code": "4620-112",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Gold Deri Antik Kahve 555-39",
+    "source_id": "549360",
+    "code": "3440.00920",
+    "barcode": "2702000555396",
+    "producer_code": "555-39",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Gold Deri Mat Siyah 555-11",
+    "source_id": "549359",
+    "code": "3440.00919",
+    "barcode": "2702000555112",
+    "producer_code": "555-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Gold Lüks Suni Deri Krako Siyah 4555-118",
+    "source_id": "549249",
+    "code": "3440.00854",
+    "barcode": "2702045655118",
+    "producer_code": "4555-118",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Gold Lüks Suni Deri Marine Siyah 4555-116",
+    "source_id": "549248",
+    "code": "3440.00853",
+    "barcode": "2702045551162",
+    "producer_code": "4555-116",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Gold Lüks Suni Deri Maya 4555-140",
+    "source_id": "549250",
+    "code": "3440.00855",
+    "barcode": "2702045551407",
+    "producer_code": "4555-140",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Gold Lüks Suni Deri Parlak Siyah 4555-112",
+    "source_id": "549247",
+    "code": "3440.00852",
+    "barcode": "2702045551124",
+    "producer_code": "4555-112",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı New Dıplomate Deri Antik Kahve 630-39",
+    "source_id": "549376",
+    "code": "3440.00926",
+    "barcode": "2702000630390",
+    "producer_code": "630-39",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı New Dıplomate Deri Mat Siyah 660-11",
+    "source_id": "549379",
+    "code": "3440.00929",
+    "barcode": "2702000660113",
+    "producer_code": "660-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı New Dıplomate Deri Yeşil 630-53",
+    "source_id": "549377",
+    "code": "3440.00927",
+    "barcode": "2702000630536",
+    "producer_code": "630-53",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Old Classic Deri Çester Yeşil 441-57",
+    "source_id": "549354",
+    "code": "3440.00915",
+    "barcode": "2702000441576",
+    "producer_code": "441-57",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Old Classic Deri Çeşter Kahve 440-44",
+    "source_id": "549353",
+    "code": "3440.00914",
+    "barcode": "2702000440449",
+    "producer_code": "440-44",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Smoothy Deri Mat Siyah 515-11",
+    "source_id": "549358",
+    "code": "3440.00918",
+    "barcode": "2702000515116",
+    "producer_code": "515-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty 2850-140",
+    "source_id": "545451",
+    "code": "3440.00835",
+    "barcode": "2702028501405",
+    "producer_code": "2850-140",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Akaju 2850-144",
+    "source_id": "549336",
+    "code": "3440.00904",
+    "barcode": "2702028501443",
+    "producer_code": "2850-144",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Akaju 2950-144",
+    "source_id": "549305",
+    "code": "3440.00894",
+    "barcode": "2702029501442",
+    "producer_code": "2950-144",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Akaju 3850-144",
+    "source_id": "549291",
+    "code": "3440.00882",
+    "barcode": "2702038501440",
+    "producer_code": "3850-144",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Akaju 3950-144",
+    "source_id": "549280",
+    "code": "3440.00871",
+    "barcode": "2702039501449",
+    "producer_code": "3950-144",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Akaju 4280-144",
+    "source_id": "549214",
+    "code": "3440.00839",
+    "barcode": "2702042801444",
+    "producer_code": "4280-144",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Antik Kahve 2850-139",
+    "source_id": "549317",
+    "code": "3440.00903",
+    "barcode": "2702028501399",
+    "producer_code": "2850-139",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Antik Kahve 2950-139",
+    "source_id": "549303",
+    "code": "3440.00892",
+    "barcode": "2702029501398",
+    "producer_code": "2950-139",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Antik Kahve 3850-139",
+    "source_id": "549289",
+    "code": "3440.00880",
+    "barcode": "2702038501396",
+    "producer_code": "3850-139",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Antik Kahve 3950-139",
+    "source_id": "549277",
+    "code": "3440.00869",
+    "barcode": "2702039501395",
+    "producer_code": "3950-139",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Çester Fındık 2950-135",
+    "source_id": "549301",
+    "code": "3440.00890",
+    "barcode": "2702029501350",
+    "producer_code": "2950-135",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Çester Fındık 3950-135",
+    "source_id": "549275",
+    "code": "3440.00867",
+    "barcode": "2702039501357",
+    "producer_code": "3950-135",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Fındık 2850-131",
+    "source_id": "549315",
+    "code": "3440.00901",
+    "barcode": "2702028501313",
+    "producer_code": "2850-131",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Fındık 2950-131",
+    "source_id": "549300",
+    "code": "3440.00889",
+    "barcode": "2702029501312",
+    "producer_code": "2950-131",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Fındık 3850-131",
+    "source_id": "549287",
+    "code": "3440.00878",
+    "barcode": "2702038501310",
+    "producer_code": "3850-131",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Fındık 3950-131",
+    "source_id": "549274",
+    "code": "3440.00866",
+    "barcode": "2702039501319",
+    "producer_code": "3950-131",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Fındık 4280-131",
+    "source_id": "549212",
+    "code": "3440.00837",
+    "barcode": "2702042801314",
+    "producer_code": "4280-131",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Kahve 2500-148",
+    "source_id": "549346",
+    "code": "3440.00910",
+    "barcode": "2702025001489",
+    "producer_code": "2500-148",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Kahve 2850-148",
+    "source_id": "549342",
+    "code": "3440.00906",
+    "barcode": "2702028501481",
+    "producer_code": "2850-148",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Kahve 2950-148",
+    "source_id": "549307",
+    "code": "3440.00896",
+    "barcode": "2702029501480",
+    "producer_code": "2950-148",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Kahve 3850-148",
+    "source_id": "549293",
+    "code": "3440.00884",
+    "barcode": "2702038501488",
+    "producer_code": "3850-148",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Kahve 3950-148",
+    "source_id": "549282",
+    "code": "3440.00873",
+    "barcode": "2702039501487",
+    "producer_code": "3950-148",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Kahve 4280-148",
+    "source_id": "549216",
+    "code": "3440.00841",
+    "barcode": "2702042801482",
+    "producer_code": "4280-148",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Siyah 2500-118",
+    "source_id": "549345",
+    "code": "3440.00909",
+    "barcode": "2702025001182",
+    "producer_code": "2500-118",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Siyah 2850-118",
+    "source_id": "549314",
+    "code": "3440.00900",
+    "barcode": "2702028501184",
+    "producer_code": "2850-118",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Siyah 2950-118",
+    "source_id": "549298",
+    "code": "3440.00888",
+    "barcode": "2702029501183",
+    "producer_code": "2950-118",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Siyah 3850-118",
+    "source_id": "549286",
+    "code": "3440.00877",
+    "barcode": "2702038501181",
+    "producer_code": "3850-118",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Krako Siyah 3950-118",
+    "source_id": "549273",
+    "code": "3440.00865",
+    "barcode": "2702039501180",
+    "producer_code": "3950-118",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Fındık 2850-136",
+    "source_id": "549316",
+    "code": "3440.00902",
+    "barcode": "2702028501368",
+    "producer_code": "2850-136",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Fındık 2950-136",
+    "source_id": "549302",
+    "code": "3440.00891",
+    "barcode": "2702029501367",
+    "producer_code": "2950-136",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Fındık 3850-136",
+    "source_id": "549288",
+    "code": "3440.00879",
+    "barcode": "2702038501365",
+    "producer_code": "3850-136",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Fındık 3950-136",
+    "source_id": "549276",
+    "code": "3440.00868",
+    "barcode": "2702039501364",
+    "producer_code": "3950-136",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Kahve 2850-146",
+    "source_id": "549337",
+    "code": "3440.00905",
+    "barcode": "2702028501467",
+    "producer_code": "2850-146",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Kahve 2950-146",
+    "source_id": "549306",
+    "code": "3440.00895",
+    "barcode": "2702029501466",
+    "producer_code": "2950-146",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Kahve 3850-146",
+    "source_id": "549292",
+    "code": "3440.00883",
+    "barcode": "2702038501464",
+    "producer_code": "3850-146",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Kahve 3950-146",
+    "source_id": "549281",
+    "code": "3440.00872",
+    "barcode": "2702039501463",
+    "producer_code": "3950-146",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Kahve 4280-146",
+    "source_id": "549215",
+    "code": "3440.00840",
+    "barcode": "2702042801468",
+    "producer_code": "4280-146",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Siyah 2850-116",
+    "source_id": "549313",
+    "code": "3440.00899",
+    "barcode": "2702028501160",
+    "producer_code": "2850-116",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Siyah 2950-116",
+    "source_id": "549297",
+    "code": "3440.00887",
+    "barcode": "2702029501169",
+    "producer_code": "2950-116",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Siyah 3850-116",
+    "source_id": "549285",
+    "code": "3440.00876",
+    "barcode": "2702038501167",
+    "producer_code": "3850-116",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Marıne Siyah 3950-116",
+    "source_id": "549272",
+    "code": "3440.00864",
+    "barcode": "2702039501166",
+    "producer_code": "3950-116",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Mat Siyah 2500-111",
+    "source_id": "549343",
+    "code": "3440.00907",
+    "barcode": "2702025001113",
+    "producer_code": "2500-111",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Mat Siyah 2850-111",
+    "source_id": "549309",
+    "code": "3440.00897",
+    "barcode": "2702028501115",
+    "producer_code": "2850-111",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Mat Siyah 2950-111",
+    "source_id": "549294",
+    "code": "3440.00885",
+    "barcode": "2702029501114",
+    "producer_code": "2950-111",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Mat Siyah 3850-111",
+    "source_id": "549283",
+    "code": "3440.00874",
+    "barcode": "2702038501112",
+    "producer_code": "3850-111",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Mat Siyah 3950-111",
+    "source_id": "549266",
+    "code": "3440.00862",
+    "barcode": "2702039501111",
+    "producer_code": "3950-111",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Maya 2950-140",
+    "source_id": "549304",
+    "code": "3440.00893",
+    "barcode": "2702029501404",
+    "producer_code": "2950-140",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Maya 3850-140",
+    "source_id": "549290",
+    "code": "3440.00881",
+    "barcode": "2702038501402",
+    "producer_code": "3850-140",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Maya 3950-140",
+    "source_id": "549278",
+    "code": "3440.00870",
+    "barcode": "2702039501401",
+    "producer_code": "3950-140",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Maya 4280-140",
+    "source_id": "549213",
+    "code": "3440.00838",
+    "barcode": "2702042801406",
+    "producer_code": "4280-140",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Parlak Siyah 2850-112",
+    "source_id": "549312",
+    "code": "3440.00898",
+    "barcode": "2702028501122",
+    "producer_code": "2850-112",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Parlak Siyah 2950-112",
+    "source_id": "549296",
+    "code": "3440.00886",
+    "barcode": "2702029501121",
+    "producer_code": "2950-112",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Parlak Siyah 3850-112",
+    "source_id": "549284",
+    "code": "3440.00875",
+    "barcode": "2702038501129",
+    "producer_code": "3850-112",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Sorty Parlak Siyah 3950-112",
+    "source_id": "549270",
+    "code": "3440.00863",
+    "barcode": "2702039501128",
+    "producer_code": "3950-112",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Suni Deri 7 Parça Sorty 2850",
+    "source_id": "62420",
+    "code": "3440.00114",
+    "barcode": "8692702028509",
+    "producer_code": "2850",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Suni Deri Classic 4410",
+    "source_id": "519223",
+    "code": "3440.00754",
+    "barcode": "8692702044103",
+    "producer_code": "4410",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Suni Deri Gold 4555",
+    "source_id": "519226",
+    "code": "3440.00758",
+    "barcode": "8692702045551",
+    "producer_code": "4555",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Suni Deri New Dıplomate 4620",
+    "source_id": "519409",
+    "code": "3440.00761",
+    "barcode": "8692702046206",
+    "producer_code": "4620",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Suni Deri Sorty 2950",
+    "source_id": "269843",
+    "code": "3440.00116",
+    "barcode": "8692702029506",
+    "producer_code": "2950",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Suni Deri Sorty 3950",
+    "source_id": "269844",
+    "code": "3440.00117",
+    "barcode": "8692702039505",
+    "producer_code": "3950",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Suni Deri Sorty Tek Kalemli 2500",
+    "source_id": "519220",
+    "code": "3440.00748",
+    "barcode": "8692702025003",
+    "producer_code": "2500",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı Suni Deri White Gold 4580",
+    "source_id": "519408",
+    "code": "3440.00760",
+    "barcode": "8692702045803",
+    "producer_code": "4580",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı White Classic Lüks Suni Deri Krako Siyah 4480-118",
+    "source_id": "549239",
+    "code": "3440.00001",
+    "barcode": "2702044801183",
+    "producer_code": "4480-118",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı White Classic Lüks Suni Deri Marıne Siyah 4490-116",
+    "source_id": "549245",
+    "code": "3440.00850",
+    "barcode": "2702044901166",
+    "producer_code": "4490-116",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı White Classic Lüks Suni Deri Mat Siyah 4490-111",
+    "source_id": "549244",
+    "code": "3440.00849",
+    "barcode": "2702044901111",
+    "producer_code": "4490-111",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı White Classic Lüks Suni Deri Maya 4480-140",
+    "source_id": "549241",
+    "code": "3440.00002",
+    "barcode": "2702044801404",
+    "producer_code": "4480-140",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı White Gold Deri Parlak Siyah 580-12",
+    "source_id": "549362",
+    "code": "3440.00922",
+    "barcode": "270200058012",
+    "producer_code": "580-12",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı White Gold Lüks Suni Deri Krako Siyah 4580-118",
+    "source_id": "549256",
+    "code": "3440.00858",
+    "barcode": "2702045801182",
+    "producer_code": "4580-118",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı White Gold Lüks Suni Deri Marıne Siyah 4580-116",
+    "source_id": "549254",
+    "code": "3440.00857",
+    "barcode": "2702045801168",
+    "producer_code": "4580-116",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Tabac Sümen Takımı White Gold Lüks Suni Deri Parlak Siyah 4580-112",
+    "source_id": "549252",
+    "code": "3440.00856",
+    "barcode": "2702045801120",
+    "producer_code": "4580-112",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Kids Çöz Boya / Bölme 5849",
+    "source_id": "509014",
+    "code": "6020.01345",
+    "barcode": "8682450148499",
+    "producer_code": "5849",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Kids Çöz Boya / Çarpma 5848",
+    "source_id": "509015",
+    "code": "6020.01346",
+    "barcode": "8682450148482",
+    "producer_code": "5848",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Kids Çöz Boya / Çıkarma 5847",
+    "source_id": "509016",
+    "code": "6020.01347",
+    "barcode": "8682450148475",
+    "producer_code": "5847",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Kids Çöz Boya / Toplama 5846",
+    "source_id": "509017",
+    "code": "6020.01348",
+    "barcode": "8682450148468",
+    "producer_code": "5846",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Kids Geri Dönüşüm 5832",
+    "source_id": "509020",
+    "code": "6020.01351",
+    "barcode": "8682450148321",
+    "producer_code": "5832",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Kids Vitaminleri Öğreniyorum 5833",
+    "source_id": "509021",
+    "code": "6020.01352",
+    "barcode": "8682450148338",
+    "producer_code": "5833",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Kids Yapboz Kelebek 5927",
+    "source_id": "509024",
+    "code": "6020.01355",
+    "barcode": "8682450149274",
+    "producer_code": "5927",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 100 Parça Afacan Yarışçı 35420",
+    "source_id": "548903",
+    "code": "6020.01448",
+    "barcode": "8682450144200",
+    "producer_code": "35420",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 100 Parça Bal Pastası 35415",
+    "source_id": "548898",
+    "code": "6020.01443",
+    "barcode": "8682450144156",
+    "producer_code": "35415",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 100 Parça Haydi Yarışalım 35418",
+    "source_id": "548901",
+    "code": "6020.01446",
+    "barcode": "8682450144187",
+    "producer_code": "35418",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 100 Parça Müzisyen Kovboylar 35417",
+    "source_id": "548900",
+    "code": "6020.01445",
+    "barcode": "8682450144170",
+    "producer_code": "35417",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 1000 Parça Astroloji Neon 4325",
+    "source_id": "487348",
+    "code": "6020.01283",
+    "barcode": "8697950843256",
+    "producer_code": "4325",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 1000 Parça Hintli 4358",
+    "source_id": "389290",
+    "code": "6020.00049",
+    "barcode": "8697950843584",
+    "producer_code": "4358",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 1000 Parça Hüzün 4348",
+    "source_id": "365881",
+    "code": "6020.00241",
+    "barcode": "8697950843485",
+    "producer_code": "4348",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 1000 Parça Kilise Vincent Van Gogh 5248",
+    "source_id": "538518",
+    "code": "6020.01377",
+    "barcode": "8682450142480",
+    "producer_code": "5248",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 1000 Parça Neon Son Keman 5266",
+    "source_id": "538538",
+    "code": "6020.01397",
+    "barcode": "8682450142664",
+    "producer_code": "5266",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 1000 Parça Renklerin Portresi 5198",
+    "source_id": "470030",
+    "code": "6020.01223",
+    "barcode": "8682450141988",
+    "producer_code": "5198",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 1000 Parça Sonsuza Kadar 5232",
+    "source_id": "489130",
+    "code": "6020.01339",
+    "barcode": "8682450142329",
+    "producer_code": "5232",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 12+24 Parça Müzisyen Hayvanlar 4490",
+    "source_id": "460194",
+    "code": "6020.01180",
+    "barcode": "8697950844901",
+    "producer_code": "4490",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 12+24 Parça Orman Dostları 4488",
+    "source_id": "440704",
+    "code": "6020.01148",
+    "barcode": "8697950844888",
+    "producer_code": "4488",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 12+24 Parça Yaz-Kış 5553",
+    "source_id": "487362",
+    "code": "6020.01297",
+    "barcode": "8682450145535",
+    "producer_code": "5553",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 16 Parça Çılgın Uçurtmacılar 5853",
+    "source_id": "487375",
+    "code": "6020.01310",
+    "barcode": "8682450148536",
+    "producer_code": "5853",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 16 Parça Misafir Kuş 5855",
+    "source_id": "487376",
+    "code": "6020.01311",
+    "barcode": "8682450148550",
+    "producer_code": "5855-",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 2000 Parça Dört Cevher 4573",
+    "source_id": "396218",
+    "code": "6020.00344",
+    "barcode": "8697950845731",
+    "producer_code": "4573",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 25 Parça Meraklı Kampçılar 5872",
+    "source_id": "487385",
+    "code": "6020.01320",
+    "barcode": "8682450148727",
+    "producer_code": "5872",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 260 Parça Birdirbir 5032",
+    "source_id": "394495",
+    "code": "6020.00321",
+    "barcode": "8682450140325",
+    "producer_code": "5032",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 260 Parça Grafitti Sao Paulo 5021",
+    "source_id": "394496",
+    "code": "6020.00322",
+    "barcode": "8682450140219",
+    "producer_code": "5021",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 500 Parça Cellist 5088",
+    "source_id": "470023",
+    "code": "6020.01218",
+    "barcode": "8682450140882",
+    "producer_code": "5088",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 500 Parça Falcı 5098",
+    "source_id": "487332",
+    "code": "6020.01267",
+    "barcode": "8682450140981",
+    "producer_code": "5098",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 500 Parça Notanın Duayenleri 5109",
+    "source_id": "538516",
+    "code": "6020.01375",
+    "barcode": "8682450141094",
+    "producer_code": "5109",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 500 Parça Orka Evreni 5085",
+    "source_id": "494522",
+    "code": "6020.01342",
+    "barcode": "8682450140851",
+    "producer_code": "5085",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 500 Parça Renkli Yelken Limanı 40504",
+    "source_id": "572399",
+    "code": "6020.01452",
+    "barcode": "8682450145368",
+    "producer_code": "40504",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 570 Parça Astroloji Saat 5003",
+    "source_id": "487336",
+    "code": "6020.01271",
+    "barcode": "8682450140035",
+    "producer_code": "5003",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 570 Parça Dünya Saati 5002",
+    "source_id": "487335",
+    "code": "6020.01270",
+    "barcode": "8682450140028",
+    "producer_code": "5002",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 570 Parça Mutlu Son Saat 5007",
+    "source_id": "487339",
+    "code": "6020.01274",
+    "barcode": "8682450140073",
+    "producer_code": "5007",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 570 Parça Su Şehri Saat 5103",
+    "source_id": "546980",
+    "code": "6020.01422",
+    "barcode": "8682450141032",
+    "producer_code": "5103",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 570 Parça Yılkı Atları Saat 5004",
+    "source_id": "487337",
+    "code": "6020.01272",
+    "barcode": "8682450140042",
+    "producer_code": "5004",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle 570 Parça Zamanın Ritmi Saat 5006",
+    "source_id": "487338",
+    "code": "6020.01273",
+    "barcode": "8682450140066",
+    "producer_code": "5006",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle Baby İlk Besinler 5822",
+    "source_id": "461040",
+    "code": "6020.01183",
+    "barcode": "8682450148222",
+    "producer_code": "5822",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle Çöp Adam 5829",
+    "source_id": "546989",
+    "code": "6020.01431",
+    "barcode": "8682450148291",
+    "producer_code": "5829",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle Hayvanlar Baby 5820",
+    "source_id": "461038",
+    "code": "6020.01181",
+    "barcode": "8682450148208",
+    "producer_code": "5820",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle Renkler Ve Şekiller Baby 5823",
+    "source_id": "461041",
+    "code": "6020.01184",
+    "barcode": "8682450148239",
+    "producer_code": "5823",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Puzzle Vücudumuzu Tanıyalım 5830",
+    "source_id": "538553",
+    "code": "6020.01411",
+    "barcode": "8682450148307",
+    "producer_code": "5830",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art Vücudumuzu Tanıyalım Doktor Setli 5865",
+    "source_id": "547290",
+    "code": "6020.01438",
+    "barcode": "8682450148659",
+    "producer_code": "5865",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Acı Kahverengi 070R-3676",
+    "source_id": "159198",
+    "code": "2682.24438",
+    "barcode": "8698517933502",
+    "producer_code": "Lv-y-070r-3676",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Açık Gül 070R-3052",
+    "source_id": "160814",
+    "code": "2682.24495",
+    "barcode": "8698517934479",
+    "producer_code": "Lv-y-070r-3052",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Açık Lila 070R-3011",
+    "source_id": "160859",
+    "code": "2682.24538",
+    "barcode": "8698517933120",
+    "producer_code": "Lv-y-070r-3011",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Açık Mercan 070R-3038",
+    "source_id": "159111",
+    "code": "2682.24134",
+    "barcode": "8698517933571",
+    "producer_code": "Lv-y-070r-3038",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Açık Nane 070R-3028",
+    "source_id": "144065",
+    "code": "2682.24114",
+    "barcode": "8698517933410",
+    "producer_code": "Lv-y-070r-3028",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Açık Ten 070R-3063",
+    "source_id": "160685",
+    "code": "2682.24485",
+    "barcode": "8698517933038",
+    "producer_code": "Lv-y-070r-3063",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Adaçayı 070R-3022",
+    "source_id": "160848",
+    "code": "2682.24529",
+    "barcode": "8698517933311",
+    "producer_code": "Lv-y-070r-3022",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Ateş Kırmızı 070R-3015",
+    "source_id": "144062",
+    "code": "2682.24111",
+    "barcode": "8698517933212",
+    "producer_code": "Lv-y-070r-3015",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Ayçiçeği 070R-3058",
+    "source_id": "160682",
+    "code": "2682.24483",
+    "barcode": "8698517934905",
+    "producer_code": "Lv-y-070r-3058",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Bebek Mavi 070R-3679",
+    "source_id": "144093",
+    "code": "2682.24142",
+    "barcode": "8698517933199",
+    "producer_code": "Lv-y-070r-3679",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Bebek Pembe 070R-3674",
+    "source_id": "132518",
+    "code": "2682.10207",
+    "barcode": "8698517933236",
+    "producer_code": "Lv-y-070r-3674",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Bej 070R-3003",
+    "source_id": "144058",
+    "code": "2682.24107",
+    "barcode": "8698517932994",
+    "producer_code": "Lv-y-070r-3003",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Bodrum Mavi 070R-3054",
+    "source_id": "216669",
+    "code": "2682.24833",
+    "barcode": "8698517934509",
+    "producer_code": "Lv-y-070r-3054",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Boncuk Mavi 070R-3014",
+    "source_id": "247254",
+    "code": "2682.25152",
+    "barcode": "8698517933175",
+    "producer_code": "Lv-y-070r-3014",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Bordo 070R-3643",
+    "source_id": "133409",
+    "code": "2682.10208",
+    "barcode": "8698517933274",
+    "producer_code": "Lv-y-070r-3643",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Bulut Mavi 070R-3609",
+    "source_id": "159121",
+    "code": "2682.24421",
+    "barcode": "8698517934585",
+    "producer_code": "Lv-y-070r-3609",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Buzul Mavi 070R-3034",
+    "source_id": "160845",
+    "code": "2682.24526",
+    "barcode": "8698517933526",
+    "producer_code": "Lv-y-070r-3034",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Çilek Kırmızı 070R-3675",
+    "source_id": "144091",
+    "code": "2682.24140",
+    "barcode": "8698517933205",
+    "producer_code": "Lv-y-070r-3675",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Derin Yeşil 070R-3026",
+    "source_id": "160707",
+    "code": "2682.24492",
+    "barcode": "8698517933366",
+    "producer_code": "Lv-y-070r-3026",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Domates Kırmızı 070R-3043",
+    "source_id": "159125",
+    "code": "2682.24423",
+    "barcode": "8698517934356",
+    "producer_code": "Lv-y-070r-3043",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Ekru Y-070R-3002",
+    "source_id": "160683",
+    "code": "2682.24484",
+    "barcode": "8698517932970",
+    "producer_code": "Lv-y-070r-3002",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Elma Yeşili 070R-3673",
+    "source_id": "144090",
+    "code": "2682.24139",
+    "barcode": "8698517933397",
+    "producer_code": "Lv-y-070r-3673",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Fıstık Yeşili 070R-3659",
+    "source_id": "160689",
+    "code": "2682.24488",
+    "barcode": "8698517933380",
+    "producer_code": "Lv-y-070r-3659",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Flamingo 070R-3007",
+    "source_id": "160862",
+    "code": "2682.24541",
+    "barcode": "8698517933052",
+    "producer_code": "Lv-y-070r-3007",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Fosforlu Pembe 070R-930",
+    "source_id": "226286",
+    "code": "2682.25119",
+    "barcode": "8698517955191",
+    "producer_code": "Lv-y-070r-930",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Fosforlu Sarı 070R-910",
+    "source_id": "226287",
+    "code": "2682.25120",
+    "barcode": "8698517955214",
+    "producer_code": "Lv-y-070r-910",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Fosforlu Turuncu 070R-920",
+    "source_id": "226285",
+    "code": "2682.25118",
+    "barcode": "8698517955221",
+    "producer_code": "Lv-y-070r-920",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Fuşya 070R-3653",
+    "source_id": "144073",
+    "code": "2682.24122",
+    "barcode": "8698517934486",
+    "producer_code": "Lv-y-070r-3653",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Gökyüzü Mavi 070R-3677",
+    "source_id": "144092",
+    "code": "2682.24141",
+    "barcode": "8698517933182",
+    "producer_code": "Lv-y-070r-3677",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Gri 070R-3647",
+    "source_id": "160709",
+    "code": "2682.10219",
+    "barcode": "8698517934561",
+    "producer_code": "Lv-y-070r-3647",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Güneş Sarı 070R-3059",
+    "source_id": "159116",
+    "code": "2682.24417",
+    "barcode": "8698517934929",
+    "producer_code": "Lv-y-070r-3059",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Haki Yeşil 070R-3027",
+    "source_id": "160847",
+    "code": "2682.24528",
+    "barcode": "8698517933373",
+    "producer_code": "Lv-y-070r-3027",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Ihlamur 070R-3029",
+    "source_id": "160857",
+    "code": "2682.24536",
+    "barcode": "8698517933434",
+    "producer_code": "Lv-y-070r-3029",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML İndigo 070R-3012",
+    "source_id": "160706",
+    "code": "2682.24491",
+    "barcode": "8698517933144",
+    "producer_code": "Lv-y-070r-3012",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kadife Kırmızı 070R-3019",
+    "source_id": "160858",
+    "code": "2682.24537",
+    "barcode": "8698517933267",
+    "producer_code": "Lv-y-070r-3019",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kahverengi 070R-3615",
+    "source_id": "132057",
+    "code": "2682.10205",
+    "barcode": "8698517934400",
+    "producer_code": "Lv-y-070r-3615",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kakao 070R-3045",
+    "source_id": "159113",
+    "code": "2682.10211",
+    "barcode": "8698517934394",
+    "producer_code": "Lv-y-070r-3045",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kelebek Mavi 070R-3044",
+    "source_id": "159118",
+    "code": "2682.24418",
+    "barcode": "8698517934370",
+    "producer_code": "Lv-y-070r-3044",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kese Kağıdı 070R-3005",
+    "source_id": "160860",
+    "code": "2682.24539",
+    "barcode": "8698517933021",
+    "producer_code": "Lv-y-070r-3005",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kestane 070R-3046",
+    "source_id": "160684",
+    "code": "2682.10217",
+    "barcode": "8698517934417",
+    "producer_code": "Lv-y-070r-3046",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Keten 070R-3004",
+    "source_id": "144059",
+    "code": "2682.24108",
+    "barcode": "8698517933014",
+    "producer_code": "Lv-y-070r-3004",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Keten Yeşili 3714",
+    "source_id": "535881",
+    "code": "2682.63559",
+    "barcode": "8698517993216",
+    "producer_code": "Lv-y-070r-3714",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kına Yeşili 070R-3025",
+    "source_id": "160852",
+    "code": "2682.24531",
+    "barcode": "8698517933359",
+    "producer_code": "Lv-y-070r-3025",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kırık Beyaz 070R-3670",
+    "source_id": "159119",
+    "code": "2682.24419",
+    "barcode": "8698517932956",
+    "producer_code": "Lv-y-070r-3670",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kırmızı Y-070R-3016",
+    "source_id": "144063",
+    "code": "2682.24112",
+    "barcode": "8698517933229",
+    "producer_code": "Lv-y-070r-3016",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kızıl Mor 070R-3050",
+    "source_id": "160816",
+    "code": "2682.24497",
+    "barcode": "8698517934455",
+    "producer_code": "Lv-y-070r-3050",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kireç Taşı 3711",
+    "source_id": "535875",
+    "code": "2682.63553",
+    "barcode": "8698517993186",
+    "producer_code": "Lv-y-070r-3711",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Koyu Mor 070R-3048",
+    "source_id": "159123",
+    "code": "2682.10212",
+    "barcode": "8698517934431",
+    "producer_code": "Lv-y-070r-3048",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Koyu Sarı 070R-3602",
+    "source_id": "159112",
+    "code": "2682.24284",
+    "barcode": "8698517933496",
+    "producer_code": "Lv-y-070r-3602",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Krem 070R-3646",
+    "source_id": "131096",
+    "code": "2682.10201",
+    "barcode": "8698517932949",
+    "producer_code": "Lv-y-070r-3646",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kum Beji 070R-3056",
+    "source_id": "220782",
+    "code": "2682.24605",
+    "barcode": "8698517934554",
+    "producer_code": "Lv-y-070r-3056",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Kuvars 3713",
+    "source_id": "535853",
+    "code": "2682.63532",
+    "barcode": "8698517993209",
+    "producer_code": "Lv-y-070r-3713",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Lacivert 070R-3611",
+    "source_id": "159062",
+    "code": "2682.10210",
+    "barcode": "8698517934387",
+    "producer_code": "Lv-y-070r-3611",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Lahor Çiviti 070R-3047",
+    "source_id": "132058",
+    "code": "2682.10206",
+    "barcode": "8698517934424",
+    "producer_code": "Lv-y-070r-3047",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Lavanta 070R-3062",
+    "source_id": "160815",
+    "code": "2682.24496",
+    "barcode": "8698517935018",
+    "producer_code": "Lv-y-070r-3062",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Leylak 070R-3010",
+    "source_id": "144061",
+    "code": "2682.24110",
+    "barcode": "8698517933113",
+    "producer_code": "Lv-y-070r-3010",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Lila 070R-3660",
+    "source_id": "144086",
+    "code": "2682.24135",
+    "barcode": "8698517934516",
+    "producer_code": "Lv-y-070r-3660",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Limon Sarı 070R-3627",
+    "source_id": "159427",
+    "code": "2682.10213",
+    "barcode": "8698517933083",
+    "producer_code": "Lv-y-070r-3627",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Limon Yeşili 070R-3666",
+    "source_id": "144088",
+    "code": "2682.24137",
+    "barcode": "8698517933403",
+    "producer_code": "Lv-y-070r-3666",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Magenta 070R-3042",
+    "source_id": "228297",
+    "code": "2682.24602",
+    "barcode": "8698517934332",
+    "producer_code": "Lv-y-070r-3042",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Mandalina Y-070R-3664",
+    "source_id": "160687",
+    "code": "2682.24487",
+    "barcode": "8698517933489",
+    "producer_code": "Lv-y-070r-3664",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Mantar Beji 070R-3040",
+    "source_id": "160842",
+    "code": "2682.24523",
+    "barcode": "8698517934301",
+    "producer_code": "Lv-y-070r-3040",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Mavi Siyah 070R-3035",
+    "source_id": "160846",
+    "code": "2682.24527",
+    "barcode": "8698517933533",
+    "producer_code": "Lv-y-070r-3035",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Mistik Yeşil 070R-3024",
+    "source_id": "159122",
+    "code": "2682.24422",
+    "barcode": "8698517933335",
+    "producer_code": "Lv-y-070r-3024",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Mor 070R-3608",
+    "source_id": "132056",
+    "code": "2682.10204",
+    "barcode": "8698517933106",
+    "producer_code": "Lv-y-070r-3608",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Napolyon Mavi 3718",
+    "source_id": "535855",
+    "code": "2682.63534",
+    "barcode": "8698517993254",
+    "producer_code": "Lv-y-070r-3718",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Oksit Yeşil 070R-3640",
+    "source_id": "160688",
+    "code": "2682.10218",
+    "barcode": "8698517933427",
+    "producer_code": "Lv-y-070r-3640",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 Ml Okyanus Mavi 3634",
+    "source_id": "386359",
+    "code": "2682.55475",
+    "barcode": "8698517974000",
+    "producer_code": "Lv-y-070r-3634",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Oxford Yeşili 3637",
+    "source_id": "386358",
+    "code": "2682.55474",
+    "barcode": "8698517974017",
+    "producer_code": "Lv-y-070r-3637",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Pas Rengi 070R-3033",
+    "source_id": "160853",
+    "code": "2682.24532",
+    "barcode": "8698517933472",
+    "producer_code": "Lv-y-070r-3033",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Pastel Mavi 3810",
+    "source_id": "386489",
+    "code": "2682.55482",
+    "barcode": "8698517974123",
+    "producer_code": "Lv-y-070r-3810",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Pastel Pembe 070R-3006",
+    "source_id": "160861",
+    "code": "2682.24540",
+    "barcode": "8698517933045",
+    "producer_code": "Lv-y-070r-3006",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Patlıcan Moru 070R-3049",
+    "source_id": "160262",
+    "code": "2682.10216",
+    "barcode": "8698517934448",
+    "producer_code": "Lv-y-070r-3049",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Pembe 070R-3604",
+    "source_id": "159430",
+    "code": "2682.10214",
+    "barcode": "8698517934530",
+    "producer_code": "Lv-y-070r-3604",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Pudra Pembe 070R-3055",
+    "source_id": "144068",
+    "code": "2682.24117",
+    "barcode": "8698517934523",
+    "producer_code": "Lv-y-070r-3055",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Royal Mavi 070R-3053",
+    "source_id": "159197",
+    "code": "2682.24437",
+    "barcode": "8698517934493",
+    "producer_code": "Lv-y-070r-3053",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Sarı 070R-3601",
+    "source_id": "144070",
+    "code": "2682.24119",
+    "barcode": "8698517933090",
+    "producer_code": "Lv-y-070r-3601",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Siyah 070R-3618",
+    "source_id": "132024",
+    "code": "2682.10203",
+    "barcode": "8698517933519",
+    "producer_code": "Lv-y-070r-3618",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Su Yeşili 070R-3662",
+    "source_id": "144087",
+    "code": "2682.24136",
+    "barcode": "8698517933540",
+    "producer_code": "Lv-y-070r-3662",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Sütlü Kahve 070R-3654",
+    "source_id": "159191",
+    "code": "2682.24435",
+    "barcode": "8698517932987",
+    "producer_code": "Lv-y-070r-3654",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Şarap 070R-3021",
+    "source_id": "159431",
+    "code": "2682.24445",
+    "barcode": "8698517933298",
+    "producer_code": "Lv-y-070r-3021",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Şeker Pembe 070R-3678",
+    "source_id": "159416",
+    "code": "2682.24439",
+    "barcode": "8698517934899",
+    "producer_code": "Lv-y-070r-3678",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Taffy 070R-3001",
+    "source_id": "144057",
+    "code": "2682.24106",
+    "barcode": "8698517932963",
+    "producer_code": "Lv-y-070r-3001",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Tarçın 070R-3057",
+    "source_id": "144069",
+    "code": "2682.24118",
+    "barcode": "8698517934578",
+    "producer_code": "Lv-y-070r-3057",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Ten 070R-3651",
+    "source_id": "144072",
+    "code": "2682.24121",
+    "barcode": "8698517934912",
+    "producer_code": "Lv-y-070r-3651",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Turkuaz 070R-3632",
+    "source_id": "144071",
+    "code": "2682.24120",
+    "barcode": "8698517933168",
+    "producer_code": "Lv-y-070r-3632",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Ultramarin 070R-3013",
+    "source_id": "159833",
+    "code": "2682.24461",
+    "barcode": "8698517933151",
+    "producer_code": "Lv-y-070r-3013",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Üzüm Yeşili 070R-3036",
+    "source_id": "160844",
+    "code": "2682.24525",
+    "barcode": "8698517933557",
+    "producer_code": "Lv-y-070r-3036",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Vanilya 070R-3039",
+    "source_id": "160708",
+    "code": "2682.24493",
+    "barcode": "8698517934295",
+    "producer_code": "Lv-y-070r-3039",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Yaprak Yeşili 070R-3672",
+    "source_id": "160686",
+    "code": "2682.24486",
+    "barcode": "8698517934363",
+    "producer_code": "Lv-y-070r-3672",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Yayla Yeşili 070R-3667",
+    "source_id": "144089",
+    "code": "2682.24138",
+    "barcode": "8698517933342",
+    "producer_code": "Lv-y-070r-3667",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Yeşil 070R-3612",
+    "source_id": "159435",
+    "code": "2682.10215",
+    "barcode": "8698517933304",
+    "producer_code": "Lv-y-070r-3612",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Yıldız Tozu 070R-3031",
+    "source_id": "160855",
+    "code": "2682.24534",
+    "barcode": "8698517933458",
+    "producer_code": "Lv-y-070r-3031",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 140 ML Yonca Yeşil 070R-3023",
+    "source_id": "159196",
+    "code": "2682.24436",
+    "barcode": "8698517933328",
+    "producer_code": "Lv-y-070r-3023",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 25 Ml Siyah 70A-3618",
+    "source_id": "587646",
+    "code": "2680.03796",
+    "barcode": "8698517901426",
+    "producer_code": "Y-20a-618",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Bej 3003",
+    "source_id": "290549",
+    "code": "2680.46133",
+    "barcode": "8698517943204",
+    "producer_code": "Lv-y-070l-3003",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Beyaz 70L-3619",
+    "source_id": "160267",
+    "code": "2680.24467",
+    "barcode": "8698517943211",
+    "producer_code": "Lv-y-070l-3619",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Fıstık Yeşili 3659",
+    "source_id": "200698",
+    "code": "2680.24594",
+    "barcode": "8698517943594",
+    "producer_code": "Lv-y-070l-3659",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Fuşya 3653",
+    "source_id": "290559",
+    "code": "2680.46143",
+    "barcode": "8698517943983",
+    "producer_code": "Lv-y-070l-3653",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Kahverengi 070L-3615",
+    "source_id": "160273",
+    "code": "2680.24473",
+    "barcode": "8698517943907",
+    "producer_code": "Lv-y-070l-3615",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Kırık Beyaz 3670",
+    "source_id": "200700",
+    "code": "2680.24596",
+    "barcode": "8698517943167",
+    "producer_code": "Lv-y-070l-3670",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Lacivert 070L-3611",
+    "source_id": "200694",
+    "code": "2680.24590",
+    "barcode": "8698517943884",
+    "producer_code": "Lv-y-070l-3611",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Lila 3660",
+    "source_id": "505944",
+    "code": "2680.63182",
+    "barcode": "8698517944010",
+    "producer_code": "Lv-y-070l-3660",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Mor 070L-3608",
+    "source_id": "160281",
+    "code": "2680.24478",
+    "barcode": "8698517943310",
+    "producer_code": "Lv-y-070l-3608",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Pastel Pembe 3006",
+    "source_id": "517624",
+    "code": "2680.63348",
+    "barcode": "8698517943259",
+    "producer_code": "Lv-y-070l-3006",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Pembe 070L-3604",
+    "source_id": "160823",
+    "code": "2680.24504",
+    "barcode": "8698517944034",
+    "producer_code": "Lv-y-070l-3604",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Royal Mavi 3053",
+    "source_id": "522212",
+    "code": "2680.63458",
+    "barcode": "8698517943990",
+    "producer_code": "Lv-y-070l-3053",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Sarı 070L-3601",
+    "source_id": "160277",
+    "code": "2680.24476",
+    "barcode": "8698517943303",
+    "producer_code": "Lv-y-070l-3601",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Siyah 70L-3618",
+    "source_id": "160269",
+    "code": "2680.24469",
+    "barcode": "8698517943723",
+    "producer_code": "Lv-y-070l-3618",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Sütlü Kahve 3654",
+    "source_id": "290560",
+    "code": "2680.46144",
+    "barcode": "8698517943198",
+    "producer_code": "Lv-y-070l-3654",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Şakayık Pembe 3018",
+    "source_id": "290566",
+    "code": "2680.46150",
+    "barcode": "8698517943464",
+    "producer_code": "Lv-y-070l-3018",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Şeker Pembe 3678",
+    "source_id": "290561",
+    "code": "2680.46145",
+    "barcode": "8698517944089",
+    "producer_code": "Lv-y-070l-3678",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Taffy 3001",
+    "source_id": "293129",
+    "code": "2680.46296",
+    "barcode": "8698517943174",
+    "producer_code": "Lv-y-070l-3001",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Turuncu 070L-3603",
+    "source_id": "160822",
+    "code": "2680.24503",
+    "barcode": "8698517943815",
+    "producer_code": "Lv-y-070l-3603",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 500 ML Yeşil 070L-3612",
+    "source_id": "160276",
+    "code": "2680.24475",
+    "barcode": "8698517943518",
+    "producer_code": "Lv-y-070l-3612",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 6x75 ML Set Makaron Renkler LV-Y-070I-AS7",
+    "source_id": "489714",
+    "code": "2680.57099",
+    "barcode": "8698517986454",
+    "producer_code": "Lv-y-070ı-as7",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 6x75 ML Set Pastel Renkler LV-Y-070I-AS2",
+    "source_id": "420265",
+    "code": "2680.56002",
+    "barcode": "8698517977643",
+    "producer_code": "Lv-y-070ı-as2",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 6x75 ML Set Simli Renkler Y-070I-AS6",
+    "source_id": "487281",
+    "code": "2680.57086",
+    "barcode": "8698517982210",
+    "producer_code": "Lv-y-070ı-as6",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 75 ML Metalik Bakır 3728",
+    "source_id": "284020",
+    "code": "2682.45484",
+    "barcode": "8698517941750",
+    "producer_code": "Lv-y-071ı-3728",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 75 ML Mor 3608",
+    "source_id": "475562",
+    "code": "2680.56856",
+    "barcode": "8698517960270",
+    "producer_code": "Lv-y-070ı-3608",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya 75 ML Turkuaz 3632",
+    "source_id": "475567",
+    "code": "2680.56861",
+    "barcode": "8698517960362",
+    "producer_code": "Lv-y-070ı-3632",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya Colorfest 6x50 ML Pastel Renk Y-C70F-AS2",
+    "source_id": "516796",
+    "code": "2680.63346",
+    "barcode": "8698517984504",
+    "producer_code": "Lv-y-c70f-as2",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya Pastel 140 ML Pastel Magenta 3816",
+    "source_id": "386488",
+    "code": "2682.55481",
+    "barcode": "8698517974130",
+    "producer_code": "Lv-y-070r-3816",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya Pastel 140 ML Pastel Mor 3808",
+    "source_id": "386490",
+    "code": "2682.55483",
+    "barcode": "8698517974154",
+    "producer_code": "Lv-y-070r-3808",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya Pastel 140 ML Pastel Sarı 3801",
+    "source_id": "386491",
+    "code": "2682.55484",
+    "barcode": "8698517974116",
+    "producer_code": "Lv-y-070r-3801",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya Pastel 140 ML Pastel Turuncu 3803",
+    "source_id": "386492",
+    "code": "2682.55485",
+    "barcode": "8698517974147",
+    "producer_code": "Lv-y-070r-3803",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Boya Pastel 140 ML Pastel Yeşil 3812",
+    "source_id": "386487",
+    "code": "2682.55480",
+    "barcode": "8698517974161",
+    "producer_code": "Lv-y-070r-3812",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artcretion Pastel Boya Tac Soft 12 Lİ",
+    "source_id": "248464",
+    "code": "4600.15433",
+    "barcode": "8712079393809",
+    "producer_code": "Rt9029012m",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Açık Gri Y-400-730",
+    "source_id": "216732",
+    "code": "2680.24896",
+    "barcode": "8698517945086",
+    "producer_code": "Lv-y-400-730",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Açık Kahve Y-400-630",
+    "source_id": "216730",
+    "code": "2680.24894",
+    "barcode": "8698517945109",
+    "producer_code": "Lv-y-400-630",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Açık Sarı Y-400-130",
+    "source_id": "216708",
+    "code": "2680.24872",
+    "barcode": "8698517945147",
+    "producer_code": "Lv-y-400-130",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Bakır Y-400-986",
+    "source_id": "295593",
+    "code": "2680.46320",
+    "barcode": "8698517965053",
+    "producer_code": "Lv-y-400-986",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Bebek Mavi Y-400-431",
+    "source_id": "216446",
+    "code": "2680.24610",
+    "barcode": "8698517945246",
+    "producer_code": "Lv-y-400-431",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Bebek Pembe Y-400-315",
+    "source_id": "216713",
+    "code": "2680.24877",
+    "barcode": "8698517945222",
+    "producer_code": "Lv-y-400-315",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Beyaz Y-400-60",
+    "source_id": "216728",
+    "code": "2680.24892",
+    "barcode": "8698517945062",
+    "producer_code": "Lv-y-400-060",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Elma Yeşil Y-400-530",
+    "source_id": "216725",
+    "code": "2680.24889",
+    "barcode": "8698517945284",
+    "producer_code": "Lv-y-400-530",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Fuşya Y-400-325",
+    "source_id": "216714",
+    "code": "2680.24878",
+    "barcode": "8698517945215",
+    "producer_code": "Lv-y-400-325",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Gold Y-400-990",
+    "source_id": "216740",
+    "code": "2680.24904",
+    "barcode": "8698517945376",
+    "producer_code": "Lv-y-400-990",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Kırmızı Y-400-340",
+    "source_id": "216717",
+    "code": "2680.24881",
+    "barcode": "8698517945307",
+    "producer_code": "Lv-y-400-340",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Koyu Gri Y-400-760",
+    "source_id": "216733",
+    "code": "2680.24897",
+    "barcode": "8698517945079",
+    "producer_code": "Lv-y-400-760",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Krom Altın Y-400-995",
+    "source_id": "216741",
+    "code": "2680.24905",
+    "barcode": "8698517945390",
+    "producer_code": "Lv-y-400-995",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Krom Gümüş Y-400-985",
+    "source_id": "216739",
+    "code": "2680.24903",
+    "barcode": "8698517945406",
+    "producer_code": "Lv-y-400-985",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Limon Yeşili Y-400-525",
+    "source_id": "216724",
+    "code": "2680.24888",
+    "barcode": "8698517945291",
+    "producer_code": "Lv-y-400-525",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Mat Beyaz M060",
+    "source_id": "432908",
+    "code": "2680.56256",
+    "barcode": "8698517976424",
+    "producer_code": "Lv-y-400-m060",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Mavi Y-400-450",
+    "source_id": "216722",
+    "code": "2680.24886",
+    "barcode": "8698517945321",
+    "producer_code": "Lv-y-400-450",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Sarı Y-400-150",
+    "source_id": "216709",
+    "code": "2680.24873",
+    "barcode": "8698517945154",
+    "producer_code": "Lv-y-400-150",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Scarlet Y-400-330",
+    "source_id": "216715",
+    "code": "2680.24879",
+    "barcode": "8698517945161",
+    "producer_code": "Lv-y-400-330",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Siyah Y-400-790",
+    "source_id": "216454",
+    "code": "2680.24618",
+    "barcode": "8698517945055",
+    "producer_code": "Lv-y-400-790",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Şeker Pembe Y-400-335",
+    "source_id": "216716",
+    "code": "2680.24880",
+    "barcode": "8698517945178",
+    "producer_code": "Lv-y-400-335",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Akrilik Sprey Boya 400 ML Turuncu Y-400-250",
+    "source_id": "216711",
+    "code": "2680.24875",
+    "barcode": "8698517945123",
+    "producer_code": "Lv-y-400-250",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Ebru Başlangıç Seti (A4 Tekneli) 12x15 ML",
+    "source_id": "506615",
+    "code": "2680.63252",
+    "barcode": "8698517986461",
+    "producer_code": "Lv-y-016-es7",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Ebru Başlangıç Seti (A4 Tekneli) 8x30 ML",
+    "source_id": "511282",
+    "code": "2680.63296",
+    "barcode": "8698517986478",
+    "producer_code": "Lv-y-016-es5",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Ebru Boyası 30 ML Kırmızı Y-016B-05",
+    "source_id": "33021",
+    "code": "2680.03258",
+    "barcode": "8698517918585",
+    "producer_code": "Lv-y-016b-05",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Ebru Boyası 30 ML Mavi Y-016B-10",
+    "source_id": "33023",
+    "code": "2680.03260",
+    "barcode": "8698517918592",
+    "producer_code": "Lv-y-016b-10",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Ebru Boyası 30 ML Pembe",
+    "source_id": "120037",
+    "code": "2680.11329",
+    "barcode": "8698517918578",
+    "producer_code": "Lv-y-016b-04",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Ebru Boyası 30 ML Sarı Y-016B-01",
+    "source_id": "33017",
+    "code": "2680.03254",
+    "barcode": "8698517918547",
+    "producer_code": "Lv-y-016b-01",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Ebru Boyası 30 ML Yeşil Y-016B-05",
+    "source_id": "33024",
+    "code": "2680.03261",
+    "barcode": "8698517918608",
+    "producer_code": "Lv-y-016b-13",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Ebru Kitresi Hazır 1000 ML Y-015M-1000",
+    "source_id": "33010",
+    "code": "2680.03250",
+    "barcode": "8698517919339",
+    "producer_code": "Lv-y-015m-1000",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Sprey Boya Vernik Mat 400 ML Y-470-02",
+    "source_id": "246905",
+    "code": "2680.25140",
+    "barcode": "8698517957980",
+    "producer_code": "Lv-y-470-02",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Sprey Boya Vernik Parlak 400 ML Y-470-01",
+    "source_id": "221534",
+    "code": "2680.03616",
+    "barcode": "8698517945413",
+    "producer_code": "Lv-y-470-01",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Sprey Boya Vernik Saten 400 ML Y-470-03",
+    "source_id": "265817",
+    "code": "2680.25705",
+    "barcode": "8698517957973",
+    "producer_code": "Lv-y-470-03",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Su Bazlı Ekstra Mat Vernik 500 ML",
+    "source_id": "479863",
+    "code": "2680.56944",
+    "barcode": "8698517983897",
+    "producer_code": "Lv-y-073l-05",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Vernik Su Bazlı Mat 140 ML",
+    "source_id": "216455",
+    "code": "2680.24619",
+    "barcode": "8698517935858",
+    "producer_code": "Lv-y-073r-002",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Vernik Su Bazlı Mat 500 ML 073L-02",
+    "source_id": "290562",
+    "code": "2680.46146",
+    "barcode": "8698517955771",
+    "producer_code": "Lv-y-073l-02",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Vernik Su Bazlı Parlak 140 ML",
+    "source_id": "284030",
+    "code": "2680.45494",
+    "barcode": "8698517935841",
+    "producer_code": "Lv-y-073r-001",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Vernik Su Bazlı Parlak 500 ML 073L-01",
+    "source_id": "284029",
+    "code": "2680.45493",
+    "barcode": "8698517955085",
+    "producer_code": "Lv-y-073l-01",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Vernik Su Bazlı Saten 140 ML",
+    "source_id": "246938",
+    "code": "2680.25146",
+    "barcode": "8698517957140",
+    "producer_code": "Lv-y-073r-03",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Vernik Su Bazlı Saten 500 Ml Lv-y-073l-03",
+    "source_id": "438082",
+    "code": "2680.56387",
+    "barcode": "8698517957133",
+    "producer_code": "Lv-y-073l-03",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artdeco Yağlı Boya JR 8 ML 7 Renk 310-S1",
+    "source_id": "33662",
+    "code": "2680.03780",
+    "barcode": "8698517914532",
+    "producer_code": "Lv-y-310-s1",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artebella Boyutlu Boya Opak 30 CC 6 Lı Set 2",
+    "source_id": "408722",
+    "code": "5560.01915",
+    "barcode": "8680256080692",
+    "producer_code": "Absbo001",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artebella Minyatür Kompozit Boyama 20x30 CM MBS-02",
+    "source_id": "408443",
+    "code": "5560.01636",
+    "barcode": "8680256057878",
+    "producer_code": "Mbs-02",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artebella Minyatür Kompozit Boyama 20x30 CM MBS-05",
+    "source_id": "408446",
+    "code": "5560.01639",
+    "barcode": "8680256057908",
+    "producer_code": "Mbs-05",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artline Çizim Kalemi 0,05 MM Siyah EK-2305",
+    "source_id": "29381",
+    "code": "2680.00080",
+    "barcode": "4974052848001",
+    "producer_code": "Lv-a-ek-2305 Black",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artline Çizim Kalemi 0.1 MM Siyah EK231",
+    "source_id": "29384",
+    "code": "2680.00083",
+    "barcode": "4974052853005",
+    "producer_code": "Lv-a-ek-231 Black",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artline Çizim Kalemi 0.4 MM Siyah EK234",
+    "source_id": "29402",
+    "code": "2680.00093",
+    "barcode": "4974052853906",
+    "producer_code": "Lv-a-ek-234 Black",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artline Çizim Kalemi 0.6 MM Siyah EK236",
+    "source_id": "29414",
+    "code": "2680.00096",
+    "barcode": "4974052800986",
+    "producer_code": "Lv-a-ek-236 Black",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artline Çizim Kalemi 0.7 MM Siyah EK237",
+    "source_id": "29420",
+    "code": "2680.00098",
+    "barcode": "4974052852619",
+    "producer_code": "Lv-a-ek-237 Black",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Artline Çizim Kalemi 0.8 MM Siyah EK238",
+    "source_id": "29426",
+    "code": "2680.00099",
+    "barcode": "4974052854804",
+    "producer_code": "Lv-a-ek-238 Black",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art-X Acrylic Marker Duo 12 Li Set 18057",
+    "source_id": "539202",
+    "code": "5461.00053",
+    "barcode": "8682374180575",
+    "producer_code": "Klm-18057",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art-X Acrylic Marker Duo 24 Lü Set 18054",
+    "source_id": "529021",
+    "code": "5463.00037",
+    "barcode": "8682374180544",
+    "producer_code": "Klm-18054",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art-X Acrylic Marker Duo 36 Lı Set 18058",
+    "source_id": "539203",
+    "code": "5461.00054",
+    "barcode": "8682374180582",
+    "producer_code": "Klm-18058",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art-X Acrylic Marker Duo 48 Li Set 18053",
+    "source_id": "539200",
+    "code": "5463.00051",
+    "barcode": "8682374180537",
+    "producer_code": "Klm-18053",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art-X Sketch Marker Duo 24 Lü Set 18047",
+    "source_id": "529017",
+    "code": "5461.00034",
+    "barcode": "8682374180476",
+    "producer_code": "Klm-18047",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art-X Sketch Marker Duo 48 Li Set 18049",
+    "source_id": "529018",
+    "code": "5461.00035",
+    "barcode": "8682374180490",
+    "producer_code": "Klm-18049",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art-X Sketch Marker Duo 60 LI Set 18050",
+    "source_id": "539204",
+    "code": "5461.00055",
+    "barcode": "8682374180506",
+    "producer_code": "Klm-18050",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Art-X Sketch Marker Duo 80 Li Set 18051",
+    "source_id": "529019",
+    "code": "5461.00036",
+    "barcode": "8682374180513",
+    "producer_code": "Klm-18051",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Assis Laminasyon Filmi A4 125 Mic 100 Lü Şeffaf A-224",
+    "source_id": "395425",
+    "code": "1540.01474",
+    "barcode": "8699435002516",
+    "producer_code": "0224",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ant 80 Prç.çantalı Blocks Pastel HP-082",
+    "source_id": "583478",
+    "code": "6589.00280",
+    "barcode": "8685703461932",
+    "producer_code": "Hp-082",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ant Blocks 184 Parça Box 184",
+    "source_id": "558090",
+    "code": "6589.00224",
+    "barcode": "8685703461468",
+    "producer_code": "Ant184-",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ant Blocks 286 Parça Box ANT286",
+    "source_id": "583474",
+    "code": "6589.00276",
+    "barcode": "8685703461475",
+    "producer_code": "Ant286",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ant Blocks 416 Parça Box ANT416",
+    "source_id": "583476",
+    "code": "6589.00278",
+    "barcode": "8685703461482",
+    "producer_code": "Ant416",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ant Blocks 52 Parça Box ANT052",
+    "source_id": "583472",
+    "code": "6589.00274",
+    "barcode": "8685703461444",
+    "producer_code": "Ant052",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ant Blocks Pastel Ast 72 Prç. ANT072-P",
+    "source_id": "599757",
+    "code": "6589.00362",
+    "barcode": "8685703461987",
+    "producer_code": "Ant072-p",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ant Blocks Pembe 286 Parça Box ANT286-P",
+    "source_id": "583475",
+    "code": "6589.00277",
+    "barcode": "8685703462205",
+    "producer_code": "Ant286-p",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ant Blocks Pembe 416 Parça Box ANT416-P",
+    "source_id": "583477",
+    "code": "6589.00279",
+    "barcode": "8685703462212",
+    "producer_code": "Ant416-p",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ant Blocks Pembe 52 Parça Box ANT052-P",
+    "source_id": "583473",
+    "code": "6589.00275",
+    "barcode": "8685703462175",
+    "producer_code": "Ant052-p",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ant Çantalı Blocks Lego 80 Parça Ant-081",
+    "source_id": "552239",
+    "code": "6589.00333",
+    "barcode": "8685703461284",
+    "producer_code": "Ant-081",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Asya 17 Parça Plastik Bul-tak ANT557",
+    "source_id": "583483",
+    "code": "6589.00285",
+    "barcode": "8685703462861",
+    "producer_code": "Ant557",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Army Set 105 Parça BIG22405",
+    "source_id": "583522",
+    "code": "6589.00324",
+    "barcode": "6925335690808",
+    "producer_code": "Bıg22405",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Askeri Set 259 Parça BIG22603",
+    "source_id": "583525",
+    "code": "6589.00327",
+    "barcode": "6924906288000",
+    "producer_code": "Bıg22603",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Askeri Set 310 Parça BIG22612",
+    "source_id": "583528",
+    "code": "6589.00330",
+    "barcode": "6921213470807",
+    "producer_code": "Bıg22612",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Askeri Set 410 Parça BIG22716",
+    "source_id": "583529",
+    "code": "6589.00331",
+    "barcode": "6921213468804",
+    "producer_code": "Bıg22716",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Askeri Set 68 Parça BIG22303",
+    "source_id": "583521",
+    "code": "6589.00323",
+    "barcode": "6927064320803",
+    "producer_code": "Bıg22303",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Askeri Uçak Set 126 Parça BIG22402",
+    "source_id": "583523",
+    "code": "6589.00325",
+    "barcode": "6925335660801",
+    "producer_code": "Bıg22402",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Askeri Uçak Set 228 Parça BIG22501",
+    "source_id": "583524",
+    "code": "6589.00326",
+    "barcode": "6925335748004",
+    "producer_code": "Bıg22501",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Çiftçi Set 215 Parça BIG28505",
+    "source_id": "583517",
+    "code": "6589.00319",
+    "barcode": "6925337770805",
+    "producer_code": "Bıg28505",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Çiftçi Seti 220 Parça BIG28506",
+    "source_id": "583516",
+    "code": "6589.00318",
+    "barcode": "6925337788008",
+    "producer_code": "Bıg28506",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Çiftçi Seti 247 Parça BIG28509",
+    "source_id": "583518",
+    "code": "6589.00320",
+    "barcode": "6921015090807",
+    "producer_code": "Bıg28509",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Fairy Set 45 Parça BIG248205",
+    "source_id": "583510",
+    "code": "6589.00312",
+    "barcode": "6921262125802",
+    "producer_code": "Bıg248205",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini İnşaat Seti 101 Parça BIG29402",
+    "source_id": "583526",
+    "code": "6589.00328",
+    "barcode": "6925337890800",
+    "producer_code": "Bıg29402",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini İnşaat Seti 115 Parça BIG29403",
+    "source_id": "583527",
+    "code": "6589.00329",
+    "barcode": "6924642270802",
+    "producer_code": "Bıg29403",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini İnşaat Seti 259 Parça BIG29504",
+    "source_id": "583503",
+    "code": "6589.00305",
+    "barcode": "6929442510806",
+    "producer_code": "Bıg29504",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini İnşaat Seti 269 Parça BIG29603",
+    "source_id": "583502",
+    "code": "6589.00304",
+    "barcode": "6925338010801",
+    "producer_code": "Bıg29603",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini İtfaiye İstasyonu 301 Parça BIG21602",
+    "source_id": "583504",
+    "code": "6589.00306",
+    "barcode": "8698828996753",
+    "producer_code": "Bıg21602",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini İtfaiye Set 309 Parça BIG21601",
+    "source_id": "583505",
+    "code": "6589.00307",
+    "barcode": "6924251810802",
+    "producer_code": "Bıg21601",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini İtfaiye Set 58 Parça BIG21202",
+    "source_id": "583515",
+    "code": "6589.00317",
+    "barcode": "6924642200809",
+    "producer_code": "Bıg21202",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini İtfaiye Seti 58 Parça BIG21201",
+    "source_id": "583514",
+    "code": "6589.00316",
+    "barcode": "6925333520800",
+    "producer_code": "Bıg21201",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Peri Seti 266 Parça BIG24510",
+    "source_id": "583507",
+    "code": "6589.00309",
+    "barcode": "6921076538805",
+    "producer_code": "Bıg24510",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Peri Seti 335 Prça BIG24610",
+    "source_id": "583506",
+    "code": "6589.00308",
+    "barcode": "6921100826809",
+    "producer_code": "Bıg24610",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Peri Seti 83 Parça BIG24308",
+    "source_id": "583511",
+    "code": "6589.00313",
+    "barcode": "6921076537808",
+    "producer_code": "Bıg24308",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Polis Set 127 Parça BIG23404",
+    "source_id": "583512",
+    "code": "6589.00314",
+    "barcode": "6924642058004",
+    "producer_code": "Bıg23404",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Polis Set 194 Parça BIG23405",
+    "source_id": "583513",
+    "code": "6589.00315",
+    "barcode": "6924510450800",
+    "producer_code": "Bıg23405",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Polis Seti 381 Parça BIG23602",
+    "source_id": "583508",
+    "code": "6589.00310",
+    "barcode": "6925336128003",
+    "producer_code": "Bıg23602",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Uzay Seti 199 Parça BIG25463",
+    "source_id": "583519",
+    "code": "6589.00321",
+    "barcode": "6925336410801",
+    "producer_code": "Bıg25463",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Ausini Uzay Seti 221 Parça BIG25535",
+    "source_id": "583520",
+    "code": "6589.00322",
+    "barcode": "6921131481800",
+    "producer_code": "Bıg25535",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Badminton 2522-Tt1443",
+    "source_id": "592852",
+    "code": "6589.00343",
+    "barcode": "8684356005869",
+    "producer_code": "2522-Tt1443",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Basket Potası Büyük Boy BMD102",
+    "source_id": "583500",
+    "code": "6589.00302",
+    "barcode": "8685703462885",
+    "producer_code": "Bmd102",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Bebekli Pilli Karavan C7988-8005",
+    "source_id": "583460",
+    "code": "6589.00262",
+    "barcode": "8684356005449",
+    "producer_code": "C7988-8005",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Büyük Hayvanlar Aslan mol-519",
+    "source_id": "583494",
+    "code": "6589.00296",
+    "barcode": "8683036985545",
+    "producer_code": "Mol-519",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Çiftlik Piyanolu Oyun Halısı MOL-559",
+    "source_id": "583438",
+    "code": "6589.00240",
+    "barcode": "8683036985903",
+    "producer_code": "Mol-559",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Dino Atack BMD504",
+    "source_id": "583482",
+    "code": "6589.00284",
+    "barcode": "8685703462526",
+    "producer_code": "Bmd504",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Fanuslu Çiçek Bricks C7725-P2334",
+    "source_id": "583442",
+    "code": "6589.00244",
+    "barcode": "8684356002929",
+    "producer_code": "C7725-p2334",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Fanuslu Çiçek Bricks C7725-P2344",
+    "source_id": "583443",
+    "code": "6589.00245",
+    "barcode": "8684356002936",
+    "producer_code": "C7725-p2344",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Fileli Raket Seti 2522-Tt1624",
+    "source_id": "592853",
+    "code": "6589.00344",
+    "barcode": "8684356005845",
+    "producer_code": "2522-Tt1624",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Fileli Raket Seti 2522-Tt1627",
+    "source_id": "592854",
+    "code": "6589.00345",
+    "barcode": "8684356005852",
+    "producer_code": "2522-Tt1627",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Karavan Set C7988-7887C/D",
+    "source_id": "583459",
+    "code": "6589.00261",
+    "barcode": "8684356005470",
+    "producer_code": "C7988-7887c/d",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kay Kay 2522-3108A",
+    "source_id": "592857",
+    "code": "6589.00348",
+    "barcode": "8684356005838",
+    "producer_code": "2522-3108A",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kova Kürek 2014",
+    "source_id": "583471",
+    "code": "6589.00273",
+    "barcode": "8699067002014",
+    "producer_code": "2014",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kt. Pilli İş Makinesi C7957-58029A",
+    "source_id": "598576",
+    "code": "6589.00353",
+    "barcode": "8684356004534",
+    "producer_code": "C7957-58029a",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kt. Pilli İş Makinesi C7957-58054",
+    "source_id": "598577",
+    "code": "6589.00354",
+    "barcode": "8684356004510",
+    "producer_code": "C7957-58054",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kt. Ütü Ve Ütü Masası MTN-002",
+    "source_id": "599756",
+    "code": "6589.00361",
+    "barcode": "8684356201643",
+    "producer_code": "Mtn-002",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kt.helikopterli Ev Seti C7988-7899",
+    "source_id": "598574",
+    "code": "6589.00351",
+    "barcode": "8684356005418",
+    "producer_code": "C7988-7899",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kutu Karavan Set C7988-8023",
+    "source_id": "592855",
+    "code": "6589.00346",
+    "barcode": "8684356005456",
+    "producer_code": "C7988-8023",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kutulu 3x3 Zeka Küpü C5830-EQY669",
+    "source_id": "583452",
+    "code": "6589.00254",
+    "barcode": "8698568930093",
+    "producer_code": "C5830-eqy669",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kutulu 9 Parça Tren C7820-JHX3301",
+    "source_id": "583449",
+    "code": "6589.00251",
+    "barcode": "8684356003711",
+    "producer_code": "C7820-jhx3301",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kutulu Asya Bebek Uçaklı ASYA-7002",
+    "source_id": "583467",
+    "code": "6589.00269",
+    "barcode": "8684356200592",
+    "producer_code": "Asya-7002",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kutulu Bebek C7811-1213-C",
+    "source_id": "583456",
+    "code": "6589.00258",
+    "barcode": "8684356003643",
+    "producer_code": "C7811-1213-c",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kutulu Beşgen Zeka Küpü C5830-EQY971",
+    "source_id": "583451",
+    "code": "6589.00253",
+    "barcode": "8698568930055",
+    "producer_code": "C5830-eqy971",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kutulu Kameralı Dron C7937-Y319D",
+    "source_id": "583448",
+    "code": "6589.00250",
+    "barcode": "8684356004749",
+    "producer_code": "C7937-y319d",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kutulu Model Araba 02062-H08111H",
+    "source_id": "583489",
+    "code": "6589.00291",
+    "barcode": "8698568931021",
+    "producer_code": "02062-H08111h",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kutulu Pilli Dinazor C7943-RS6187",
+    "source_id": "583447",
+    "code": "6589.00249",
+    "barcode": "8684356004800",
+    "producer_code": "C7943-rs6187",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Kutulu Pilli Dinazor C7943-RS6188",
+    "source_id": "583446",
+    "code": "6589.00248",
+    "barcode": "8684356004794",
+    "producer_code": "C7943-rs6188",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Meslekler&Meyveler Parmak Kukla MOL-402",
+    "source_id": "583465",
+    "code": "6589.00267",
+    "barcode": "8683036983343",
+    "producer_code": "Mol-402",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Metal Model Araba 02062-H08666H",
+    "source_id": "583490",
+    "code": "6589.00292",
+    "barcode": "8698568931076",
+    "producer_code": "02062-H08666h",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Metal Model Araba 02062-H09111H",
+    "source_id": "583491",
+    "code": "6589.00293",
+    "barcode": "8698568931052",
+    "producer_code": "02062-H09111h",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Metal Mutfak Çay Seti C7953-966-D26/D29",
+    "source_id": "583463",
+    "code": "6589.00265",
+    "barcode": "8684356004480",
+    "producer_code": "C7953-966-d26/d29",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Metal Mutfak Seti C7953-966-D22/D28",
+    "source_id": "583462",
+    "code": "6589.00264",
+    "barcode": "8684356004473",
+    "producer_code": "C7953-966-d22/d28",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Model Toyota Land Crusıer 02062-H08222H",
+    "source_id": "583492",
+    "code": "6589.00294",
+    "barcode": "8698568931038",
+    "producer_code": "02062-H08222h",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Nikola Tesla Habitat Sera Set Deniz 70157",
+    "source_id": "583495",
+    "code": "6589.00297",
+    "barcode": "8699067000157",
+    "producer_code": "70157",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Nikola Tesla Habitat Sera Set Dino 70164",
+    "source_id": "583496",
+    "code": "6589.00298",
+    "barcode": "8699067000164",
+    "producer_code": "70164",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Nikola Tesla Habitat Sera Set Farm 70133",
+    "source_id": "583497",
+    "code": "6589.00299",
+    "barcode": "8699067000133",
+    "producer_code": "70133",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Nikola Tesla Habitat Sera Set Safari 70140",
+    "source_id": "583498",
+    "code": "6589.00300",
+    "barcode": "8699067000140",
+    "producer_code": "70140",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Orkestra Piyanolu Oyun Halısı MOL-560",
+    "source_id": "583439",
+    "code": "6589.00241",
+    "barcode": "8683036985910",
+    "producer_code": "Mol-560",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak 2Li Zeka Spor Seti Hsn001",
+    "source_id": "602003",
+    "code": "6589.00378",
+    "barcode": "8697675391780",
+    "producer_code": "Hsn001",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak 4x4 Zeka Küpü A8294-FX7842",
+    "source_id": "554855",
+    "code": "6589.00182",
+    "barcode": "8684356000796",
+    "producer_code": "A8294-fx7842",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak 5 Ass.Soft Bebekler MOL-114",
+    "source_id": "535752",
+    "code": "6589.00098",
+    "barcode": "8683036981288",
+    "producer_code": "Asy-mol-114",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak 6X6 Şarjlı İş Makinesi C7977-lqd01-3f",
+    "source_id": "601999",
+    "code": "6589.00374",
+    "barcode": "8684356005265",
+    "producer_code": "C7977-lqd01-3f",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak ant blocks 100 Parça City Set ANT011",
+    "source_id": "520345",
+    "code": "6589.00050",
+    "barcode": "8685703462427",
+    "producer_code": "Asy-ant011",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak ant blocks 100 Parça Island ANT010",
+    "source_id": "520344",
+    "code": "6589.00049",
+    "barcode": "8685703462403",
+    "producer_code": "Asy-ant010",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Ant Blocks 104 Parça ANT104",
+    "source_id": "568165",
+    "code": "6589.00124",
+    "barcode": "8685703461451",
+    "producer_code": "Asy-ant104",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Ant Blocks 48 Parça ANT048",
+    "source_id": "516732",
+    "code": "6589.00024",
+    "barcode": "8685703461413",
+    "producer_code": "Asy-ant048",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Ant Blocks 48 Parça Pastel Renk ANT048-P",
+    "source_id": "516733",
+    "code": "6589.00025",
+    "barcode": "8685703461970",
+    "producer_code": "Asy-ant048-p",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Ant Blocks Pembe 104 Parça ANT104-P",
+    "source_id": "568166",
+    "code": "6589.00235",
+    "barcode": "8685703462182",
+    "producer_code": "Asy-ant104-p",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Ant Megapol Kutu Oyunu Ant711",
+    "source_id": "601988",
+    "code": "6589.00363",
+    "barcode": "8685703462854",
+    "producer_code": "Ant711",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Antreman Merdiveni 1260",
+    "source_id": "554892",
+    "code": "6589.00219",
+    "barcode": "8699067001260",
+    "producer_code": "1260",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Antrenman Çanak Seti 0072",
+    "source_id": "554893",
+    "code": "6589.00220",
+    "barcode": "8699067000072",
+    "producer_code": "0072",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Arabalar Kartela 3 Lü ASY-168",
+    "source_id": "443923",
+    "code": "6589.00010",
+    "barcode": "8698568913959",
+    "producer_code": "Asy-168",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Ay Yıldız Jet Uçurtma HK3013",
+    "source_id": "554884",
+    "code": "6589.00211",
+    "barcode": "8684659543013",
+    "producer_code": "Hk3013",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bebek 35 CM ELF23101",
+    "source_id": "516755",
+    "code": "6589.00043",
+    "barcode": "8681078009007",
+    "producer_code": "Asy-elf23101",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bebek 35 CM ELF23131",
+    "source_id": "517131",
+    "code": "6589.00044",
+    "barcode": "8681078009106",
+    "producer_code": "Asy-elf23131",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bebek 35 CM ELF23231",
+    "source_id": "516738",
+    "code": "6589.00030",
+    "barcode": "8681078009120",
+    "producer_code": "Asy-elf23231",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bebek C5814-7722-3",
+    "source_id": "541982",
+    "code": "6589.00160",
+    "barcode": "8698568930451",
+    "producer_code": "C5814-7722-3",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bebek C5814-A8-21",
+    "source_id": "541981",
+    "code": "6589.00159",
+    "barcode": "8698568930444",
+    "producer_code": "C5814-a8-21",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bebek Seti C5814-8822-34",
+    "source_id": "541978",
+    "code": "6589.00156",
+    "barcode": "8698568930475",
+    "producer_code": "C5814-8822-34",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bebek Seti C5814-8855-26",
+    "source_id": "541979",
+    "code": "6589.00157",
+    "barcode": "8698568930482",
+    "producer_code": "C5814-8855-26",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bebek Seti C5814-A8-14",
+    "source_id": "541980",
+    "code": "6589.00158",
+    "barcode": "8698568930468",
+    "producer_code": "C5814-a8-14",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bebekli Ütü Seti SMK003",
+    "source_id": "516754",
+    "code": "6589.00042",
+    "barcode": "8682431090038",
+    "producer_code": "Asy-smk003",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bouncing Ball ANT708",
+    "source_id": "554888",
+    "code": "6589.00215",
+    "barcode": "8685703462816",
+    "producer_code": "Ant708",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Bubbles Sword 62040",
+    "source_id": "564448",
+    "code": "6589.00233",
+    "barcode": "8683086620403",
+    "producer_code": "62040",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Butik Hulahop ANTH001",
+    "source_id": "541971",
+    "code": "6589.00149",
+    "barcode": "8684356200479",
+    "producer_code": "Anth001",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Büyük Köpek Balığı PYR004",
+    "source_id": "558092",
+    "code": "6589.00226",
+    "barcode": "8684356200806",
+    "producer_code": "Pyr004",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Büyük Tırtıl PYR-01",
+    "source_id": "554859",
+    "code": "6589.00186",
+    "barcode": "8684356200417",
+    "producer_code": "Pyr-01",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Çılgın Araba 01076-999G-21A",
+    "source_id": "520349",
+    "code": "6589.00054",
+    "barcode": "8698568927703",
+    "producer_code": "Asy-01076-999g-21a",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Çiçek Dükkanım Çadır MOL-294",
+    "source_id": "554850",
+    "code": "6589.00177",
+    "barcode": "8683036980717",
+    "producer_code": "Mol-294",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Çizgili Top TP-46110",
+    "source_id": "554840",
+    "code": "6589.00167",
+    "barcode": "8681737461108",
+    "producer_code": "Tp-46110",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Deniz Hayvanları 9 Ass. 21616-E022",
+    "source_id": "443918",
+    "code": "6589.00005",
+    "barcode": "8698568913836",
+    "producer_code": "Asy-21616-e022",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Dinazorlar Sesli 4 Ass 22714-789-01020304",
+    "source_id": "516721",
+    "code": "6589.00013",
+    "barcode": "8698568927833",
+    "producer_code": "Asy-22714-789-01020304",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Dino Kamyon BMD502",
+    "source_id": "520593",
+    "code": "6589.00056",
+    "barcode": "8685703462465",
+    "producer_code": "Asy-bmd502",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Dino Mikser BMD501",
+    "source_id": "520343",
+    "code": "6589.00048",
+    "barcode": "8685703462441",
+    "producer_code": "Asy-bmd501",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Display Box Traktör 7845-955-167",
+    "source_id": "554862",
+    "code": "6589.00189",
+    "barcode": "8684356001168",
+    "producer_code": "7845-955-167",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Display Kt. Su Tabancası 21320-S03A",
+    "source_id": "554863",
+    "code": "6589.00190",
+    "barcode": "8684356004244",
+    "producer_code": "21320-S03a",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Display Kuşlar A8322-968",
+    "source_id": "602001",
+    "code": "6589.00376",
+    "barcode": "8684356002295",
+    "producer_code": "A8322-968",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Display Metal Araba 02062-FY6288-12D",
+    "source_id": "554881",
+    "code": "6589.00208",
+    "barcode": "",
+    "producer_code": "02062-Fy6288-12d",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Display Sesli Metal Araba 02062-Fy6338-12d",
+    "source_id": "602005",
+    "code": "6589.00380",
+    "barcode": "8698568930949",
+    "producer_code": "02062-Fy6338-12d",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Display Sürtmeli Motosiklet A8303-3623",
+    "source_id": "554874",
+    "code": "6589.00201",
+    "barcode": "",
+    "producer_code": "A8303-3623",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Dozer Bmd Work Power BMD0001",
+    "source_id": "516728",
+    "code": "6589.00020",
+    "barcode": "8685703462328",
+    "producer_code": "Asy-bmd0001",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Dozer Kamyon 2 Li BMD002",
+    "source_id": "554827",
+    "code": "6589.00163",
+    "barcode": "8685703462557",
+    "producer_code": "Bmd002",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Duvar ANT703",
+    "source_id": "554887",
+    "code": "6589.00214",
+    "barcode": "8685703462762",
+    "producer_code": "Ant703",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Düğmeli Top 15 Cm TP-46609",
+    "source_id": "554837",
+    "code": "6589.00165",
+    "barcode": "8681737466097",
+    "producer_code": "Tp-46609",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Fayton 02731-SS099A/B/C",
+    "source_id": "541953",
+    "code": "6589.00118",
+    "barcode": "8698568931731",
+    "producer_code": "02731-Ss099a/b/c",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Gökkuşağı Uçurtma HK3006",
+    "source_id": "558093",
+    "code": "6589.00227",
+    "barcode": "8684659543006",
+    "producer_code": "Hk3006",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Gövdesi Dolgulu Bebek 60 Cm ELF249109",
+    "source_id": "554849",
+    "code": "6589.00176",
+    "barcode": "8684356200653",
+    "producer_code": "Elf249109",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Güzellik Seti SMK025",
+    "source_id": "541974",
+    "code": "6589.00152",
+    "barcode": "8682431090250",
+    "producer_code": "Smk025",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Happy Yappers Slap Bank Bileklik Papagan",
+    "source_id": "570402",
+    "code": "6589.00239",
+    "barcode": "8400602959515",
+    "producer_code": "Hy-332/9590",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Hayvan Seti PVC C5865-0120-24",
+    "source_id": "541966",
+    "code": "6589.00144",
+    "barcode": "8698568929721",
+    "producer_code": "C5865-0120-24",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kameralı Dron 22571-Td09",
+    "source_id": "601994",
+    "code": "6589.00369",
+    "barcode": "8684356008068",
+    "producer_code": "22571-Td09",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kamyon BMD401",
+    "source_id": "516741",
+    "code": "6589.00033",
+    "barcode": "8685703462366",
+    "producer_code": "Asy-bmd401",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kartela 3 Lü Deniz Kızı A8339-6021",
+    "source_id": "554878",
+    "code": "6589.00205",
+    "barcode": "8684356002547",
+    "producer_code": "A8339-6021",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kartela Telsiz C7771-2289",
+    "source_id": "601991",
+    "code": "6589.00366",
+    "barcode": "8684356003483",
+    "producer_code": "C7771-2289",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kartela Transform C7846-mf6600-1",
+    "source_id": "601995",
+    "code": "6589.00370",
+    "barcode": "8684356003940",
+    "producer_code": "C7846-mf6600-1",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kartela Transform C7846-mf6601-1/6605-1",
+    "source_id": "601996",
+    "code": "6589.00371",
+    "barcode": "8684356003933",
+    "producer_code": "C7846-mf6601-1/6605-1",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kartela Yılan C7879-6005b/c-6007a/c",
+    "source_id": "602004",
+    "code": "6589.00379",
+    "barcode": "8684356003131",
+    "producer_code": "C7879-6005b/c-6007a/c",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Köpekler 6 Ass.21616-E014",
+    "source_id": "443921",
+    "code": "6589.00008",
+    "barcode": "8698568913775",
+    "producer_code": "Asy-21616-e014",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kt. Çöp Kamyonu BMD403",
+    "source_id": "535995",
+    "code": "6589.00104",
+    "barcode": "8685703462489",
+    "producer_code": "Asy-bmd403",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kt. Sweptor Dino Çöp Kamyonu BMD503",
+    "source_id": "554825",
+    "code": "6589.00162",
+    "barcode": "8685703462502",
+    "producer_code": "Bmd503",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kt.takı Seti 19241-JY998A",
+    "source_id": "554860",
+    "code": "6589.00187",
+    "barcode": "8698568931625",
+    "producer_code": "19241-Jy998a",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Kutu Çay Seti SMK023",
+    "source_id": "535755",
+    "code": "6589.00101",
+    "barcode": "8682431090236",
+    "producer_code": "Asy-smk023",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Küçük Köpek Balığı PYR003",
+    "source_id": "558096",
+    "code": "6589.00230",
+    "barcode": "8684356200752",
+    "producer_code": "Pyr003",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Let Me Fınd 705",
+    "source_id": "558095",
+    "code": "6589.00229",
+    "barcode": "8685703462786",
+    "producer_code": "Ant705",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Lisans Baskılı 10 Cm 8 Ass. Top TP-46150",
+    "source_id": "554841",
+    "code": "6589.00168",
+    "barcode": "8681737462624",
+    "producer_code": "Tp-46150",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Lisans Baskılı 13 Cm 10 Ass. Top TP-46095",
+    "source_id": "554842",
+    "code": "6589.00169",
+    "barcode": "8681737464673",
+    "producer_code": "Tp-46095",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Lisans Baskılı 23 Cm 8 Ass.Top TP-46490",
+    "source_id": "554834",
+    "code": "6589.00164",
+    "barcode": "8681737465847",
+    "producer_code": "Tp-46490",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Lisanslı Toyota Landcrusıee 2062-FY89008-12D",
+    "source_id": "554882",
+    "code": "6589.00209",
+    "barcode": "8698568927536",
+    "producer_code": "2062-Fy89008-12d",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak lkayblox Tren Seti 41 Parça 2403",
+    "source_id": "535996",
+    "code": "6589.00105",
+    "barcode": "8699067002403",
+    "producer_code": "Asy-2403",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Maket Vücut Seti 00926-3302",
+    "source_id": "541977",
+    "code": "6589.00155",
+    "barcode": "8698568929011",
+    "producer_code": "00926-3302",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Mangal Seti 14 Parça Mtn-001",
+    "source_id": "599399",
+    "code": "6589.00360",
+    "barcode": "8684356201629",
+    "producer_code": "Mtn-001",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Meslek Parmak Kukla MOL-109",
+    "source_id": "516747",
+    "code": "6589.00039",
+    "barcode": "8683036981059",
+    "producer_code": "Asy-mol-109",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Metal Araba Minik 20006-YPD-Q127",
+    "source_id": "547477",
+    "code": "6589.00123",
+    "barcode": "8698568931434",
+    "producer_code": "20006-Ypd-q127",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Mini Farm Çiftlik Seti KLC008",
+    "source_id": "541976",
+    "code": "6589.00154",
+    "barcode": "8699520702260",
+    "producer_code": "Klc008",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Molie Orman Macerası Aktivite Merkezi Ve Oyun Halısı",
+    "source_id": "516727",
+    "code": "6589.00019",
+    "barcode": "8647365890093",
+    "producer_code": "Asy-022/mol-023/mol-093",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Müzikli Bebek 40 cm ELF23108",
+    "source_id": "554854",
+    "code": "6589.00181",
+    "barcode": "8684356200011",
+    "producer_code": "Elf23108",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Müzikli Gövdesi Dolgulu Bebek 60cm ELF249110",
+    "source_id": "554848",
+    "code": "6589.00175",
+    "barcode": "8684356200677",
+    "producer_code": "Elf249110",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Org 49 Tuş 11257-Bx-1621b",
+    "source_id": "601992",
+    "code": "6589.00367",
+    "barcode": "8684356007825",
+    "producer_code": "11257-Bx-1621b",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Paten 34-37 TT700-M",
+    "source_id": "568170",
+    "code": "6589.00237",
+    "barcode": "8698568916820",
+    "producer_code": "Asy-tt700-m",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Peluş Oyuncak Maymun 35 CM ELF23301",
+    "source_id": "517132",
+    "code": "6589.00045",
+    "barcode": "8681078009144",
+    "producer_code": "Asy-elf23301",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Peluş Oyuncak Monster Friend 4100900",
+    "source_id": "516740",
+    "code": "6589.00032",
+    "barcode": "8683979220390",
+    "producer_code": "Asy-4100900",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Penguen ANT704",
+    "source_id": "554885",
+    "code": "6589.00212",
+    "barcode": "8685703462779",
+    "producer_code": "Ant704",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Pilli Airfryer 01349-1017",
+    "source_id": "541961",
+    "code": "6589.00141",
+    "barcode": "8698568928762",
+    "producer_code": "01349-1017",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Pilli Araba 06834-998-55A.B.C",
+    "source_id": "541967",
+    "code": "6589.00145",
+    "barcode": "8698568931175",
+    "producer_code": "06834-998-55A.b.c",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Pilli İş Makineleri 06834-998-49A.B.C.D",
+    "source_id": "554877",
+    "code": "6589.00204",
+    "barcode": "8698568931144",
+    "producer_code": "06834-998-49A.b.c.d",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Pilli Taşıyıcı Tır A8341-2632-2/2629A-6",
+    "source_id": "554875",
+    "code": "6589.00202",
+    "barcode": "8684356001779",
+    "producer_code": "A8341-2632-2/2629a-6",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Pilli Vinç E8767-58052",
+    "source_id": "602006",
+    "code": "6589.00381",
+    "barcode": "8684356006583",
+    "producer_code": "E8767-58052",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Pilli Yazar Kasa A8239-CF8214/15",
+    "source_id": "554880",
+    "code": "6589.00207",
+    "barcode": "8684356000611",
+    "producer_code": "A8239-cf8214/15",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Playblox Tren Seti 77 Parça 2397",
+    "source_id": "536049",
+    "code": "6589.00110",
+    "barcode": "8699067002397",
+    "producer_code": "Asy-2397",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Playtoys 4 Lü Duba 1123",
+    "source_id": "554894",
+    "code": "6589.00221",
+    "barcode": "8699067001123",
+    "producer_code": "1123",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Playtoys 8 Li Duba 1062",
+    "source_id": "558097",
+    "code": "6589.00231",
+    "barcode": "8699067001062",
+    "producer_code": "1062",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Poşette Bebek Elf23107",
+    "source_id": "520592",
+    "code": "6589.00055",
+    "barcode": "8684356200004",
+    "producer_code": "Asy-elf23107",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Pvc Asker Seti A8149-JL668-83",
+    "source_id": "554857",
+    "code": "6589.00184",
+    "barcode": "8684356001083",
+    "producer_code": "A8149-jl668-83",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Pvc Futbol Topu 15 Cm 150 Gr 4 Renk TP-46607",
+    "source_id": "554838",
+    "code": "6589.00166",
+    "barcode": "8681737466073",
+    "producer_code": "Tp-46607",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Robot Transform 12279-LB-998D",
+    "source_id": "516746",
+    "code": "6589.00038",
+    "barcode": "8698568928335",
+    "producer_code": "Asy-12279-lb-998d",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Römorklu Traktör KID.00056",
+    "source_id": "516739",
+    "code": "6589.00031",
+    "barcode": "8683511000565",
+    "producer_code": "Asy-kıd.00056",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Sesli Kanatlı Dinazor 22714-789-57",
+    "source_id": "516749",
+    "code": "6589.00041",
+    "barcode": "8698568927895",
+    "producer_code": "Asy-22714-789-57",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Sesli Metal Polis Arabası 2062-FY6008P-12D",
+    "source_id": "516745",
+    "code": "6589.00037",
+    "barcode": "8698568927413",
+    "producer_code": "Asy-2062-fy6008p-12d",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Sesli-Işıklı Sürtmeli Motosiklet C5809-8080A-10",
+    "source_id": "536851",
+    "code": "6589.00112",
+    "barcode": "8698568930147",
+    "producer_code": "Asy-c5809-8080a-10",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Sesli-Işıklı Sürtmeli Motosiklet C5809-8080A-5",
+    "source_id": "536852",
+    "code": "6589.00113",
+    "barcode": "8698568930154",
+    "producer_code": "Asy-c5809-8080a-5",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Silindir Vahşi Hayvanlar A8322-966",
+    "source_id": "602002",
+    "code": "6589.00377",
+    "barcode": "8684356002288",
+    "producer_code": "A8322-966",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Soft Kahraman Bebekler 5 Asst. MOL-157",
+    "source_id": "535753",
+    "code": "6589.00099",
+    "barcode": "8683036981950",
+    "producer_code": "Asy-mol-157",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Soft Sevimli Bebekler 5 Asst. MOL-156",
+    "source_id": "535754",
+    "code": "6589.00100",
+    "barcode": "8683036981943",
+    "producer_code": "Asy-mol-156",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Sök-tak Uçak/helicopter/uçak 3341-D4A",
+    "source_id": "554843",
+    "code": "6589.00170",
+    "barcode": "8684562630008",
+    "producer_code": "3341-D4a",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Süpriz Yumurta Standlı ASYA-7001",
+    "source_id": "522140",
+    "code": "6589.00068",
+    "barcode": "8698562104711",
+    "producer_code": "Asy-asya-7001",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Şarjlı Jeep 16648-911-661A",
+    "source_id": "601997",
+    "code": "6589.00372",
+    "barcode": "8698568931816",
+    "producer_code": "16648-911-661A",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Şarjlı Su Tabancası C7965-1002C",
+    "source_id": "554866",
+    "code": "6589.00193",
+    "barcode": "8684356004657",
+    "producer_code": "C7965-1002c",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Şarjlı Su Tabancası C7965-1003C",
+    "source_id": "554871",
+    "code": "6589.00198",
+    "barcode": "8684356004633",
+    "producer_code": "C7965-1003c",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Şarjlı Su Tabancası C7965-1005C",
+    "source_id": "554867",
+    "code": "6589.00194",
+    "barcode": "8684356004640",
+    "producer_code": "C7965-1005c",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Şarjlı Su Tabancası C7965-8005C",
+    "source_id": "554873",
+    "code": "6589.00200",
+    "barcode": "8684356004602",
+    "producer_code": "C7965-8005c",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Şarjlı U/k Tekne 03617-MX-0010-1/7",
+    "source_id": "564449",
+    "code": "6589.00234",
+    "barcode": "8684356005494",
+    "producer_code": "03617-Mx-0010-1/7",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Tır Seti Sesli-Işıklı 06834-998-47B",
+    "source_id": "541957",
+    "code": "6589.00138",
+    "barcode": "8698568931137",
+    "producer_code": "06834-998-47B",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Transform Araba A8146-333-3",
+    "source_id": "541999",
+    "code": "6589.00161",
+    "barcode": "8684356000154",
+    "producer_code": "A8146-333-3",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak U/k 6X6 Şarjlı İş Makinesi C7977-lqd01-4f",
+    "source_id": "601998",
+    "code": "6589.00373",
+    "barcode": "8684356005272",
+    "producer_code": "C7977-lqd01-4f",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak U/k 6X6 Şarjlı Kamyon C7977-lqd01-5f",
+    "source_id": "602000",
+    "code": "6589.00375",
+    "barcode": "8684356005258",
+    "producer_code": "C7977-lqd01-5f",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak U/k Şarjlı Pick-up 16648-911-352A",
+    "source_id": "554865",
+    "code": "6589.00192",
+    "barcode": "8698568931892",
+    "producer_code": "16648-911-352A",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Uçak Dron 22571-D1",
+    "source_id": "601993",
+    "code": "6589.00368",
+    "barcode": "8684356008075",
+    "producer_code": "22571-D1",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Uzaktan Kumandalı Helikopter 22571-F110",
+    "source_id": "536850",
+    "code": "6589.00111",
+    "barcode": "8698568930680",
+    "producer_code": "Asy-22571-f110",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Uzay Su Tabancası C7823-BY-5",
+    "source_id": "554870",
+    "code": "6589.00197",
+    "barcode": "",
+    "producer_code": "C7823-by-5",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Vahşi Hayvanlar 12 li asorti A8155-bs009",
+    "source_id": "601990",
+    "code": "6589.00365",
+    "barcode": "",
+    "producer_code": "A8155-bs009",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Vahşi Hayvanlar 6 lı Asorti A8155-bs003",
+    "source_id": "601989",
+    "code": "6589.00364",
+    "barcode": "",
+    "producer_code": "A8155-bs003",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Vakum Molokül 709",
+    "source_id": "558094",
+    "code": "6589.00228",
+    "barcode": "8685703462823",
+    "producer_code": "Ant709",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Yarış Arabam Çadır MOL-295",
+    "source_id": "554851",
+    "code": "6589.00178",
+    "barcode": "8683036980724",
+    "producer_code": "Mol-295",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Zeka Küpü 00195-394-5",
+    "source_id": "554856",
+    "code": "6589.00183",
+    "barcode": "8698568928700",
+    "producer_code": "00195-394-5",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Oyuncak Zeka Küpü 00195-EQY738",
+    "source_id": "535748",
+    "code": "6589.00094",
+    "barcode": "8698568928694",
+    "producer_code": "Asy-00195-eqy738",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Pelüş El Kuklası 5 Asst. MOL-516",
+    "source_id": "583466",
+    "code": "6589.00268",
+    "barcode": "8683036985637",
+    "producer_code": "Mol-516",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Playblox Block Neon 83 Pcs Bag Girls&boys 2939",
+    "source_id": "583485",
+    "code": "6589.00287",
+    "barcode": "8699067002939",
+    "producer_code": "2939",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Playblox Block Shine 107pcs Bag Girls&boys 2953",
+    "source_id": "583486",
+    "code": "6589.00288",
+    "barcode": "8699067002953",
+    "producer_code": "2953",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Playtoys Monster HAir Studio Oyun Hamur 0270",
+    "source_id": "523810",
+    "code": "6589.00089",
+    "barcode": "8699067000270",
+    "producer_code": "Asy-270",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Playtoys Osft Blocks 48 Parça 1185",
+    "source_id": "583499",
+    "code": "6589.00301",
+    "barcode": "8699067001185",
+    "producer_code": "1185",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Prenses Çadır Mol-296",
+    "source_id": "592856",
+    "code": "6589.00347",
+    "barcode": "8683036985927",
+    "producer_code": "Mol-296",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Prizma Zeka Küpü 00195-330",
+    "source_id": "583453",
+    "code": "6589.00255",
+    "barcode": "8698568928731",
+    "producer_code": "00195-330",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Pvc Büyük Kanatlı Atlar C7797-918",
+    "source_id": "583487",
+    "code": "6589.00289",
+    "barcode": "8684356003124",
+    "producer_code": "C7797-918",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Pvc Futbol Topu 20Cm 270 Gr 4 Renk Tp-46608",
+    "source_id": "584837",
+    "code": "6589.00334",
+    "barcode": "8681737466080",
+    "producer_code": "Tp-46608",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Pvc Kanatlı Atlar C7797-530",
+    "source_id": "583488",
+    "code": "6589.00290",
+    "barcode": "8684356003117",
+    "producer_code": "C7797-530",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Safari Piyanolu Oyun Halısı MOL-557",
+    "source_id": "583440",
+    "code": "6589.00242",
+    "barcode": "8683036985880",
+    "producer_code": "Mol-557",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Safari&çiftlik Parmak Kukla MOL-401",
+    "source_id": "583464",
+    "code": "6589.00266",
+    "barcode": "8683036983473",
+    "producer_code": "Mol-401",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Seksek BMD057",
+    "source_id": "598582",
+    "code": "6589.00359",
+    "barcode": "8685703462922",
+    "producer_code": "Bmd057",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Sessiz Top 2522-JY-5",
+    "source_id": "592330",
+    "code": "6589.00341",
+    "barcode": "8684356005876",
+    "producer_code": "2522-Jy-5",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Sessiz Top 2522-JY-8",
+    "source_id": "592331",
+    "code": "6589.00342",
+    "barcode": "8684356005883",
+    "producer_code": "2522-Jy-8",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Sevimli Pelüş Uyku Arkadaşım 5 Asst. MIN-513",
+    "source_id": "583479",
+    "code": "6589.00281",
+    "barcode": "8683036985606",
+    "producer_code": "Mın-513",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Stres Yayı C7988-BY605-3W/5W",
+    "source_id": "583493",
+    "code": "6589.00295",
+    "barcode": "8684356005388",
+    "producer_code": "C7988-by605-3w/5w",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Su Tabancası Display Kutu 21657-HY-11",
+    "source_id": "588070",
+    "code": "6589.00337",
+    "barcode": "8684356005685",
+    "producer_code": "21657-Hy-11",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Su Tabancası Display Kutu 21657-HY-12",
+    "source_id": "588071",
+    "code": "6589.00338",
+    "barcode": "8684356005692",
+    "producer_code": "21657-Hy-12",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Su Tabancası Display Kutu 24336-2168",
+    "source_id": "588068",
+    "code": "6589.00335",
+    "barcode": "8684356005678",
+    "producer_code": "24336-2168",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Tekne Kartela Pilli 00558-311-93",
+    "source_id": "588069",
+    "code": "6589.00336",
+    "barcode": "8684356005753",
+    "producer_code": "00558-311-93",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya U/k Şarjlı Cont.tır C7722-569Y-60",
+    "source_id": "583445",
+    "code": "6589.00247",
+    "barcode": "8684356003247",
+    "producer_code": "C7722-569y-60",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya U/k Şarjlı Çöp Kamyonu C7977-LQD01-7F",
+    "source_id": "598580",
+    "code": "6589.00357",
+    "barcode": "8684356005241",
+    "producer_code": "C7977-lqd01-7f",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya U/k Şarjlı Harç Kamyonu C7977-LQD01-6F",
+    "source_id": "598579",
+    "code": "6589.00356",
+    "barcode": "8684356005234",
+    "producer_code": "C7977-lqd01-6f",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya U/k Yürüyen Dinozor C5792-666-61A",
+    "source_id": "598581",
+    "code": "6589.00358",
+    "barcode": "8698568929417",
+    "producer_code": "C5792-666-61a",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Uçurtma Atlı 543037",
+    "source_id": "588072",
+    "code": "6589.00339",
+    "barcode": "8684659543037",
+    "producer_code": "543037",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Uçurtma Peri Kız 543020",
+    "source_id": "588073",
+    "code": "6589.00340",
+    "barcode": "8684659543020",
+    "producer_code": "543020",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Unicorn Piyanolu Oyun Halısı MOL-558",
+    "source_id": "583441",
+    "code": "6589.00243",
+    "barcode": "8683036985897",
+    "producer_code": "Mol-558",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Walala Kutulu Bebek C7811-1213-1",
+    "source_id": "583458",
+    "code": "6589.00260",
+    "barcode": "8684356003698",
+    "producer_code": "C7811-1213-1",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Walala Kutulu Bebek C7811-1213-13",
+    "source_id": "583454",
+    "code": "6589.00256",
+    "barcode": "8684356003667",
+    "producer_code": "C7811-1213-13",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Walala Kutulu Bebek C7811-1213-3",
+    "source_id": "583455",
+    "code": "6589.00257",
+    "barcode": "8684356003681",
+    "producer_code": "C7811-1213-3",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Walala Kutulu Bebek C7811-1213-G",
+    "source_id": "583457",
+    "code": "6589.00259",
+    "barcode": "8684356003650",
+    "producer_code": "C7811-1213-g",
+    "images": []
+  },
+  {
+    "enabled": true,
+    "name": "Asya Zeka Küpü C7741-EQY954",
+    "source_id": "583450",
+    "code": "6589.00252",
+    "barcode": "8684356003001",
+    "producer_code": "C7741-eqy954",
+    "images": []
   }
 ]
